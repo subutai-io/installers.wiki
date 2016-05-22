@@ -1,4 +1,4 @@
-# Windows Installer: Known Issues with antivirus software 
+# Windows Installer: Known Issues with Antivirus Software 
 
 There are two antivirus engines which can show false positive on virus/malware checks:
 1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe).  
