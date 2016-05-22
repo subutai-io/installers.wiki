@@ -1,8 +1,12 @@
 # Windows Installer: Known Issues with antivirus software 
 
 There are two antivirus engines which can show false positive on virus/malware checks:
-1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe).
-2. Qihoo-360 (360 Total Security, https://www.360totalsecurity.com/en/) shows positive (HEUR/QVM03.0.0000.Malware.Gen) for all Visual Studio compiled .exe without digital signature.
-So turn off these antivirus software for time of download/installation of Subutai Social sowtware.
-Some antivirus software (Comodo for example, others can be added as tested) can prevent copying of files during installation, some will give warnings and perform checks (Avira, AVAST), this why we ask You to turn off antivirus software for installation time. 
-360 Total Securiry software should be turned off on uninstal too (~ 10 minutes).
+1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe).  
+
+2. Qihoo-360 (360 Total Security, https://www.360totalsecurity.com/en/) shows positive (HEUR/QVM03.0.0000.Malware.Gen) for all Visual Studio compiled .exe without digital signature.  
+
+So turn off these antivirus software for time of download/installation of Subutai Social software.  
+
+Some antivirus software (Comodo for example, others can be added as tested) can prevent copying of files during installation, some will give warnings and perform checks (Avira, AVAST), this why we ask You to turn off antivirus software for installation time.  
+
+360 Total Security software should be turned off on uninstal too (~ 10 minutes).
