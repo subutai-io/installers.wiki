@@ -82,8 +82,12 @@ It means that installation finished, but we still need to check if everything wa
   
 ##Post-installation actions  
   
-  1. Log in to SubutaiTray with Your Hub credentials.
-  2. 
+  1. Log in to SubutaiTray with Your Hub credentials.  
+
+  2. SubutaiTray You can find in the left lower corner, in tray. Right click on tray icon to see menu. First we should try to connect to Subutai console with browser - click on Launch->Launch SS Console. If everything going well You will see Subutai Social Login page. Log in as user admin with password secret. You should see Monitor Page.  
+
+  3. Check System->About page.
+
   
 
   
