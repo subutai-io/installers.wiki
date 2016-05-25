@@ -2,9 +2,9 @@
 
 **The package includes:**
 
- * Resource Host 
+ * Resource Host -
   Mandatory Installation
- * Management Host
+ * Management Host -
   Optional Installation
 
 **Additional Dependencies:**
