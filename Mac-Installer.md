@@ -38,13 +38,13 @@ rm -rf "~/VirtualBox VMs/subutai"
 
 ### Possible issues:
 
-Missing VM Subutai in VirtualBox after installation:
+Missing VM Subutai in VirtualBox after installation.
 Log file view: 
 > VBoxManage: error: VD: error VERR_NO_MEMORY opening image file 'snappy-disk1.vmdk' (VERR_NO_MEMORY)
 
 **Solution**:  Reboot the computer and run the installation again.
 
-Sudo commands executed incorrectly after installing OS X system updates
+Sudo commands executed incorrectly after installing OS X system update.
 Log file view : 
 > ./postinstall: sudo: <your_user_name>: command not found
 
