@@ -1,6 +1,6 @@
 ## Subutai Social Software Installation Manual for Windows Systems 
   
-Subutai Social software can be installed on x64 windows systems starting from Windows 7. Hardware requirements include:  
+1.  Subutai Social software can be installed on x64 windows systems starting from Windows 7. Hardware requirements include:  
   
    1. 2 or more processors/cores  
 
@@ -33,9 +33,9 @@ Installer will install Subutai Social and other software needed:
 
    8. MinGW64 ssh and ssh-keygen  
 
-## 1.  Known Issues  
+##2.  Known Issues  
   
-###Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
+###2.1.  Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
   
 There are two antivirus engines which can show false positive on virus/malware checks: 
 
@@ -51,14 +51,14 @@ Some antivirus software (Comodo for example) can prevent copying of files during
 
 360 Total Security software should be turned off before uninstall too (~ 10 minutes).
 
-###Virtual Machines  
+###2.2.  Virtual Machines  
   
 On all virtual machines Hardware virtualization support should be configured on creation time. If configured later - will not work.  
 
 On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case.
   
   
-## 2.  Download  
+## 3. Installer Download  
 
 Subutai Social Installer for Windows can be downloaded from Subutai Social site: https://subutai.io/installation.html or with direct link:  
   
@@ -72,9 +72,9 @@ Developers can install -dev or -master versions:
 
 If You are using Jiangmin antivirus/antimalware software, disable it for download and installation time as it can show fault positive (see Known Problems section).  
  
-## 3.  Installation  
+## 4.  Installation  
   
-### 3.1 Preinstallation Check  
+### 4.1 Preinstallation Check, First Stage 
 
 Double click downloaded file to start installation. You will see installer window and after some time Preinstall Form appears. There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutay can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install colored in red.   
   
@@ -87,7 +87,7 @@ To avoid that Windows 7 users should check HW virtualization themselves before i
 
 Note: Hardware Virtualization support must be enabled even You are installing on virtual machine.  
 
-###Downloading and Installation of software needed, second stage of Install  
+###4.2  Download and Installation of software needed, second stage of Install  
 
 After Preinstall Check form finished, Installer will work several seconds, then it will be closed, do some clean, and second part of installation begins - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation simply closing window.
 
@@ -95,7 +95,7 @@ Note: After unsuccessful installation run Uninstall: Start->All Applications->Su
  
 <picture>
 
-###Finished Installation 
+###4.3 Finishing Installation 
 When all the installation steps performed You will see Installation Finished form and within 10-20 seconds SubutaiTray Login form appears.  
  
 <picture>  
@@ -103,19 +103,17 @@ When all the installation steps performed You will see Installation Finished for
 It means that installation finished, but we still need to check if everything was installed successfully and works properly.  
   
   
-##Post-installation actions  
+##5  Post-install actions  
   
   1. Log in to SubutaiTray with Your Hub credentials.  
 
-  2. SubutaiTray You can find in the left lower corner, in tray. Right click on tray icon to see menu. First we should try to connect to Subutai console with browser - click on Launch->Launch SS Console. If everything going well You will see Subutai Social Login page. Log in as user admin with password secret. You should see Monitor Page.  
+  2. SubutaiTray You can find in the right lower corner, in tray. Right click on tray icon to see menu. First we should try to connect to Subutai console with browser - click on Launch->Launch SS Console. If everything going well You will see Subutai Social Login page. Log in as user admin with password secret. You should see Monitor Page.  
   
   3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall and try to install later.  
   
-  4.  Check if E2E plugin installed
+  4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find message informing that E2E plugin was not installed, install it (press Install button) and create key.  
 
-
-
-  4. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install later. 
+  5. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install later. 
 
 
   
