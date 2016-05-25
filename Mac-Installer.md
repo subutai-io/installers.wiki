@@ -23,13 +23,18 @@ All the additional dependencies downloaded and installed automatically.
 The components are downloaded from a remote repository during the installation
 Log settings can be viewed in : _/var/log/install.log_
 
-### Deleting:
+### Uninstall:
 
-1. Turn off p2p daemon
-
-`sudo launchctl unload /Library/LaunchDaemons/io.subutai.p2p.daemon.plist`
-
-2. Delete directory _/Applications/Subutai_
+```bash
+#!/bin/bash
+# Turn off p2p daemon
+sudo launchctl unload /Library/LaunchDaemons/io.subutai.p2p.daemon.plist
+# Delete Subutai Directory
+rm -rf /Applications/Subutai
+# Delete Subutai VMs
+rm -rf "~/VirtualBox VMs/snappy"
+rm -rf "~/VirtualBox VMs/subutai"
+```
 
 ### Possible issues:
 
