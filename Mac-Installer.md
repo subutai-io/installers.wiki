@@ -20,7 +20,7 @@
 
 All the additional dependencies downloaded and installed automatically.
 
-The components are downloaded from a remote repository during the installation
+The components are downloaded from a remote repository during the installation.
 Log settings can be viewed in : _/var/log/install.log_
 
 ### Uninstall:
