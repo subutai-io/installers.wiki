@@ -109,11 +109,11 @@ It means that installation finished, but we still need to check if everything wa
 
   2. You can find SubutaiTray in the right lower corner. Right click on tray icon to see menu. First we should connect to Subutai console with browser - click on Launch->Launch SS Console. If everything is going well You will see Subutai Social Login page. Log in as username - "admin" with password - "secret" credentials. You should see Monitor Page.  
   
-  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall and try to install again.  
+  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall Subutai and try to install it again.  
   
   4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
 
-  5. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install again. 
+  5. Check System->About page. It should show  RH and  p2p versions. If something is missing - uninstall Subutai and try to install it again. 
 
 
   
