@@ -85,18 +85,18 @@ But for Windows 7 we can not define if Hardware Virtualization support enabled o
   
 To avoid that Windows 7 users should check HW virtualization themselves before install. You can do it in BIOS processor settings (enable VT-x), or You can download and run as Administrator Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
 
-Note: Hardware Virtualization support must be enabled even You are installing on virtual machine.  
+Note: Hardware Virtualization support must be enabled even if You are installing on virtual machine.  
 
 ###4.2  Download and Installation of software needed, second stage of Install  
 
-After Preinstall Check form finished, Installer will work several seconds, then it will be closed, do some clean, and second part of installation begins - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation simply closing window.
+After Preinstall Check form finished, Installer will work several seconds, then it will be closed, do some cleanup, then second part of installation begins - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation simply closing window.
 
 Note: After unsuccessful installation run Uninstall: Start->All Applications->Subutai folder->Uninstall or uninstall from Control Panel
  
 <picture>
 
 ###4.3 Finishing Installation 
-When all the installation steps performed You will see Installation Finished form and within 10-20 seconds SubutaiTray Login form appears.  
+When all the installation steps performed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
  
 <picture>  
 
@@ -107,19 +107,19 @@ It means that installation finished, but we still need to check if everything wa
   
   1. Log in to SubutaiTray with Your Hub credentials.  
 
-  2. SubutaiTray You can find in the right lower corner, in tray. Right click on tray icon to see menu. First we should try to connect to Subutai console with browser - click on Launch->Launch SS Console. If everything going well You will see Subutai Social Login page. Log in as user admin with password secret. You should see Monitor Page.  
+  2. You can find SubutaiTray in the right lower corner. Right click on tray icon to see menu. First we should connect to Subutai console with browser - click on Launch->Launch SS Console. If everything is going well You will see Subutai Social Login page. Log in as username - "admin" with password - "secret" credentials. You should see Monitor Page.  
   
-  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall and try to install later.  
+  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall and try to install again.  
   
-  4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find message informing that E2E plugin was not installed, install it (press Install button) and create key.  
+  4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
 
-  5. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install later. 
+  5. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install again. 
 
-
-  
 
   
 
+  
+
 
 
 
@@ -128,7 +128,6 @@ It means that installation finished, but we still need to check if everything wa
 
   
   
-
 
 
 
