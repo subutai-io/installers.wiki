@@ -85,7 +85,7 @@ But for Windows 7 we can not define if Hardware Virtualization support enabled o
   
 To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can download and run as Administrator Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
 
-Note: Hardware Virtualization support must be enabled even if You are installing on virtual machine.  
+Note: Hardware Virtualization support must be enabled even if You are installing it on virtual machine.  
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
