@@ -8,7 +8,7 @@
 
    3. At least 10 GB of free disk space (for virtual machine)  
   
-   4. Hardware virtualization support allowed in BIOS, even if You are installing on virtual machine  
+   4. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
   
    5. DHCP server should present on local area network  
   
