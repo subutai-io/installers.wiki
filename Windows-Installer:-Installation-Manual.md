@@ -4,7 +4,7 @@ Subutai Social software can be installed on x64 windows systems starting from Wi
   
    1. 2 or more processors/cores  
 
-   2. 4 or more GB RAM  
+   2. 2 or more GB RAM  
 
    3. At least 10 GB of free disk space (for virtual machine)  
   
@@ -33,7 +33,30 @@ Installer will install Subutai Social and other software needed:
 
    8. MinGW64 ssh and ssh-keygen  
 
-## 1.  Known Problems  
+## 1.  Known Issues  
+  
+###Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
+  
+There are two antivirus engines which can show false positive on virus/malware checks: 
+
+  1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe). 
+
+
+  2. Qihoo-360 (360 Total Security, https://www.360totalsecurity.com/en/) shows positive (HEUR/QVM03.0.0000.Malware.Gen) for all Visual Studio compiled .exe without digital signature. 
+
+
+So turn off these antivirus software for time of download/installation of Subutai Social software. 
+
+Some antivirus software (Comodo for example) can prevent copying of files during installation, this why we recommend You to turn off antivirus software for installation time. 
+
+360 Total Security software should be turned off before uninstall too (~ 10 minutes).
+
+###Virtual Machines  
+  
+On all virtual machines Hardware virtualization support should be configured on creation time. If configured later - will not work.  
+
+On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case.
+  
   
 ## 2.  Download  
 
@@ -85,8 +108,15 @@ It means that installation finished, but we still need to check if everything wa
   1. Log in to SubutaiTray with Your Hub credentials.  
 
   2. SubutaiTray You can find in the left lower corner, in tray. Right click on tray icon to see menu. First we should try to connect to Subutai console with browser - click on Launch->Launch SS Console. If everything going well You will see Subutai Social Login page. Log in as user admin with password secret. You should see Monitor Page.  
+  
+  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall and try to install later.  
+  
+  4.  Check if E2E plugin installed
 
-  3. Check System->About page.
+
+
+  4. Check System->About page. It should show  RH and  p2p versions. If something missed - something was wrong with installation, uninstall and try to install later. 
+
 
   
 
