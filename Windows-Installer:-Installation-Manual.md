@@ -76,9 +76,19 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 ### 4.1 Preinstallation Check, First Stage 
 
-Double click downloaded file to start installation. You will see installer window and appearing Preinstall Form after some time. There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red.   
+Double click downloaded file to start installation. You will see installer window and appearing Preinstall Form after some time.   
   
-But for Windows 7 we can not define if Hardware Virtualization support enabled or not. In this case You can:  
+![Start Install form](https://cloud.githubusercontent.com/assets/16958983/15532175/34c0bfa2-2280-11e6-81c1-b8ed51a4c213.JPG)  
+
+There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red.   
+
+
+  
+But for Windows 7 we can not define if Hardware Virtualization support enabled or not.   
+  
+![Preinstall Win 7](https://cloud.githubusercontent.com/assets/16958983/15532163/298be904-2280-11e6-9ecb-c2ad6ece9442.JPG)  
+  
+In this case You can:  
 
   1. Press Next button and cancel installation (close Installer window). In this case You may need to perform uninstall as some changes were done in Your system. You can do it from Start->All Applications->Subutai folder->Uninstall or from Control Panel.
   2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). In this case You will see the step "Waiting for SSH" is running more that 10-15 minutes. Close Installer window and uninstall properly.
@@ -89,12 +99,12 @@ Note: Hardware Virtualization support must be enabled even if You are installing
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
-When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation by simply closing window.
+When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation by simply closing window.  
+  
+![Waiting for SSH](https://cloud.githubusercontent.com/assets/16958983/15532181/39aeef84-2280-11e6-98d1-99a0adb6be80.JPG)
 
 Note: After unsuccessful installation run Uninstall: Start->All Applications->Subutai folder->Uninstall or uninstall from Control Panel
  
-<picture>
-
 ###4.3 Finishing Installation 
 When all the installation steps performed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
  
@@ -109,11 +119,20 @@ It means that installation finished, but we still need to check if everything wa
 
   2. You can find SubutaiTray in the right lower corner. Right click on tray icon to see menu. First we should connect to Subutai console with browser - click on Launch->Launch SS Console. If everything is going well You will see Subutai Social Login page. Log in as username - "admin" with password - "secret" credentials. You should see Monitor Page.  
   
-  3. If You see some colored graphics on page, Check if E2E plugin was installed. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall Subutai and try to install it again.  
+  3. If You see some colored graphics on page. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall Subutai and try to install it again.  
+  
+![Monitor good](https://cloud.githubusercontent.com/assets/16958983/15532157/1f29a29e-2280-11e6-8770-c4c6078c1e6b.JPG)  
+  
+![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
   
   4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
+  
+![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG)
+
+![Key creation](https://cloud.githubusercontent.com/assets/16958983/15532196/41d3e1e2-2280-11e6-8873-4379ae93467d.JPG)
 
   5. Check System->About page. It should show  RH and  p2p versions. If something is missing - uninstall Subutai and try to install it again. 
+
 
 
   
