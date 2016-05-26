@@ -1,13 +1,14 @@
 ### The Os X net installer is a set of scripts that installs Subutai Social and required to it software.
 
 **The package includes:**
-
- * Resource Host -
+[[https://github.com/subutai-io/installers/blob/master/mac/screenshots/installation-type.png|alt=installation-type]]
+ * Resource Host - Underlying operating system used by Subutai Social.
   Mandatory Installation
- * Management Host -
+ * Management Host - Subutai Social Management console.
   Optional Installation
 
-**Additional Dependencies:**
+**Additional Dependencies:** <br />
+The following components are installed onto your system if not already present:
 
 * VirtualBox*
 * Google Chrome*
@@ -20,7 +21,7 @@
 
 All the additional dependencies downloaded and installed automatically.
 
-The components are downloaded from a remote repository during the installation.
+The components are downloaded from a remote repository during the installation.<br />
 Log settings can be viewed in : _/var/log/install.log_
 
 ### Uninstall:
