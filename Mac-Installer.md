@@ -1,4 +1,6 @@
-### The Os X net installer is a set of scripts that installs Subutai Social and required to it software.
+### The Mac OS X Net Installer 
+
+The net installer is composed of a set of scripts that installs Subutai Social and t's required software dependencies.
 
 [[https://github.com/subutai-io/installers/blob/master/mac/screenshots/installation-type.png|alt=installation-type]]
 **The package includes:**
