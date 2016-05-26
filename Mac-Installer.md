@@ -1,7 +1,7 @@
 ### The Os X net installer is a set of scripts that installs Subutai Social and required to it software.
 
-**The package includes:**
 [[https://github.com/subutai-io/installers/blob/master/mac/screenshots/installation-type.png|alt=installation-type]]
+**The package includes:**
  * Resource Host - Underlying operating system used by Subutai Social.
   Mandatory Installation
  * Management Host - Subutai Social Management console.
