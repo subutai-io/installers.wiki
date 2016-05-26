@@ -4,7 +4,7 @@
   
    1. 2 or more processors/cores  
 
-   2. 2 or more GB RAM  
+   2. 4 or more GB RAM  
 
    3. At least 10 GB of free disk space (for virtual machine)  
   
@@ -75,6 +75,8 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
 ## 4.  Installation  
   
 ### 4.1 Preinstallation Check, First Stage 
+  
+If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also check that installation folder is empty (or does not exist). Remove it manually if exists (usually it is "C:\Subutai" folder).
 
 Double click downloaded file to start installation. You will see installer window and appearing Preinstall Form after some time.   
   
