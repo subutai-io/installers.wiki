@@ -95,9 +95,9 @@ In this case You can:
   1. Press Next button and cancel installation (close Installer window). In this case You may need to perform uninstall as some changes were done in Your system. You can do it from Start->All Applications->Subutai folder->Uninstall or from Control Panel.
   2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). In this case You will see the step "Waiting for SSH" is running more that 10-15 minutes. Close Installer window and uninstall properly.
   
-To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can download and run as Administrator Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
+To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can download and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
 
-Note: Hardware Virtualization support must be enabled even if You are installing it on virtual machine.  
+Note: Hardware Virtualization support must be enabled even if You are installing Subutai on virtual machine.  
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
@@ -135,7 +135,7 @@ It means that installation finished, but we still need to check if everything wa
 
   5. Check System->About page. It should show  RH and  p2p versions. If something is missing - uninstall Subutai and try to install it again. 
 
-
+![About_Good](https://cloud.githubusercontent.com/assets/16958983/15568877/ff8c9e16-234f-11e6-8c39-56c560402141.JPG)
 
   
 
