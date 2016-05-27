@@ -3,6 +3,7 @@
 The net installer is composed of a set of scripts that installs Subutai Social and t's required software dependencies.
 
 [[https://github.com/subutai-io/installers/blob/master/mac/screenshots/installation-type.png|alt=installation-type]]
+
 **The package includes:**
  * Resource Host - Underlying operating system used by Subutai Social.
   Mandatory Installation
@@ -25,6 +26,18 @@ All the additional dependencies downloaded and installed automatically.
 
 The components are downloaded from a remote repository during the installation.<br />
 Log settings can be viewed in : _/var/log/install.log_
+
+### Installation Process:
+
+Installation providing VirtualBox VM with installed operating system ready to use Subutai Social.<br />
+If "Management Host" has been selected, will be installed Management Console - interface for management containers, deploy containers from out templates list, interaction with [Hub](http://hub.subut.ai/) and many other functions.<br />
+Installer also providing Subutai Tray App - Tool for easy use of Subutai Social.
+
+### Post-install
+
+After installation you can find new and running "subutai" VM on VirtualBox.<br />
+And running Subutai Tray App on your tray-bar.<br />
+Please go to our [web-site to introduction on using Subutai Social and Hub.](https://subutai.io/first-launch.html)
 
 ### Uninstall:
 
