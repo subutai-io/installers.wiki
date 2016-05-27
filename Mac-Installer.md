@@ -31,8 +31,7 @@ Log settings can be viewed in : _/var/log/install.log_
 The Installation process will create a virtual machine that is ready to use Subutai Social. If you select MH then the Console will be installed - Console is an interface for managing containers which allows to create containers on the basis of publicly available templates, communicate with the hub and other functions. Also for managing your Subutai Social environment a Tray app program will be installed. 
  
 
-### Post-install
-Post-install:
+### Post-install:
 When installation is complete you will see a new virtual machine named Subutai in your VirtualBox. The Tray app will also be launced which you can find in your menu-bar.  
 [You can visit out site to learn more about the Subutai Social and Hub.](https://subutai.io/first-launch.html)
 
