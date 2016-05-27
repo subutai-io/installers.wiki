@@ -33,7 +33,7 @@ The Installation process will create a virtual machine that is ready to use Subu
 
 ### Post-install:
 When installation is complete you will see a new virtual machine named Subutai in your VirtualBox. The Tray app will also be launced which you can find in your menu-bar.  
-[You can visit out site to learn more about the Subutai Social and Hub.](https://subutai.io/first-launch.html)
+[You can visit our site to learn more about the Subutai Social and Hub.](https://subutai.io/first-launch.html)
 
 ### Uninstall:
 
