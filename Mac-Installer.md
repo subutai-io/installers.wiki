@@ -28,16 +28,13 @@ The components are downloaded from a remote repository during the installation.<
 Log settings can be viewed in : _/var/log/install.log_
 
 ### Installation Process:
-
-Installation providing VirtualBox VM with installed operating system ready to use Subutai Social.<br />
-If "Management Host" has been selected, will be installed Management Console - interface for management containers, deploy containers from out templates list, interaction with [Hub](http://hub.subut.ai/) and many other functions.<br />
-Installer also providing Subutai Tray App - Tool for easy use of Subutai Social.
+The Installation process will create a virtual machine that is ready to use Subutai Social. If you select MH then the Console will be installed - Console is an interface for managing containers which allows to create containers on the basis of publicly available templates, communicate with the hub and other functions. Also for managing your Subutai Social environment a Tray app program will be installed. 
+ 
 
 ### Post-install
-
-After installation you can find new and running "subutai" VM on VirtualBox.<br />
-And running Subutai Tray App on your tray-bar.<br />
-Please go to our [web-site to introduction on using Subutai Social and Hub.](https://subutai.io/first-launch.html)
+Post-install:
+When installation is complete you will see a new virtual machine named Subutai in your VirtualBox. The Tray app will also be launced which you can find in your menu-bar.  
+[You can visit out site to learn more about the Subutai Social and Hub.](https://subutai.io/first-launch.html)
 
 ### Uninstall:
 
