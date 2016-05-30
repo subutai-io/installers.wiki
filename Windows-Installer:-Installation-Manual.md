@@ -82,8 +82,9 @@ Double click downloaded file to start installation. You will see installer windo
   
 ![Start Install form](https://cloud.githubusercontent.com/assets/16958983/15532175/34c0bfa2-2280-11e6-81c1-b8ed51a4c213.JPG)  
 
-There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red.   
-
+There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
+  
+![cannot install](https://cloud.githubusercontent.com/assets/16958983/15532164/2b2504d0-2280-11e6-94a2-a85703344410.JPG)
 
   
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not.   
@@ -98,6 +99,12 @@ In this case You can:
 To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can download and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
 
 Note: Hardware Virtualization support must be enabled even if You are installing Subutai on virtual machine.  
+  
+Note: If after double-click on installer you see error window like this:  
+  
+![nonworking installer](https://cloud.githubusercontent.com/assets/16958983/15652164/069ad08e-26a6-11e6-82cb-33cb62fa73a0.PNG)
+
+it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation.
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
