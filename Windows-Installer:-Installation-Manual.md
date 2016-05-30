@@ -128,19 +128,23 @@ It means that installation finished, but we still need to check if everything wa
 
   2. You can find SubutaiTray in the right lower corner. Right click on tray icon to see menu. First we should connect to Subutai console with browser - click on Launch->Launch SS Console. If everything is going well You will see Subutai Social Login page. Log in as username - "admin" with password - "secret" credentials. You should see Monitor Page.  
   
-  3. If You see some colored graphics on page. If no - wait ~20-30 minutes and check again. If Monitor page is empty - installation was unsuccessful, uninstall Subutai and try to install it again.  
+  3. If You see some colored graphics on page, it means that probably everything was installed and is working prpperly.   
   
 ![Monitor good](https://cloud.githubusercontent.com/assets/16958983/15532157/1f29a29e-2280-11e6-8770-c4c6078c1e6b.JPG)  
   
+If no - wait for 1-2 minutes and check again. Try it 3-5 times. If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again.
+  
 ![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
   
-  4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
+  4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check if plugin was installed and enable it in Chrome Control->Settings->Extentions. If You did not find E2E plugin on Extentions Page,  check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
   
 ![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG)
+  
+Key creation:  
 
 ![Key creation](https://cloud.githubusercontent.com/assets/16958983/15532196/41d3e1e2-2280-11e6-8873-4379ae93467d.JPG)
 
-  5. Check System->About page. It should show  RH and  p2p versions. If something is missing - uninstall Subutai and try to install it again. 
+  5. Check System->About page. It should show  RH and  p2p versions. If something is missing (No RH connected for example), wait 1-2 minutes and refresh page. Repeat it 3-5 times with 2 minutes interval. If after 15-20 minutes it not changes -  uninstall Subutai and try to install it again. 
 
 ![About_Good](https://cloud.githubusercontent.com/assets/16958983/15568877/ff8c9e16-234f-11e6-8c39-56c560402141.JPG)
 
