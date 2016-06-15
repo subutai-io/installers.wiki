@@ -1,6 +1,7 @@
 In some cases special actions may be needed, we will try to describe it here.
 
-1. Uninstaller hangs. During uninstallation process You can see that Uninstall window or progress form stacked. If nothing happens for period more than 5 minutes, iut means that product was not removed and it need to be removed manualy.
+## Uninstaller hangs. 
+During uninstallation process You can see that Uninstall window or progress form is stacked. If nothing happens for period more than 5 minutes, iut means that product was not removed and it need to be removed manualy.
 
 First check if there are running Subutai processes: press Alt+Ctrl+Delete -> Task Manager and look for subutai-network-installer and uninstall-clean processes. Terminate processes if present.
 
@@ -16,6 +17,18 @@ HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\
 
 Start new installation.
 
-2. Installer shows mwssage about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and lower security level.
+## Installation requires Internet connection
+Installer shows message about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and lower security level.
+  
+  
+## Installation process hangs on "Waiting for SSH" stage
+This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall.
+
+On Windows 7 this situation can arise if Hardware Virtualization support is not allowed in BIOS.
+
+## Installation process hangs on "Running Installation Scripts" stage
+Check if other Subutai machines are running. Stop installation and uninstall. Turn off (or remove) all Subutai machines (machines with names like "subutai-yyymmddhhmm").
+ 
+
 
 
