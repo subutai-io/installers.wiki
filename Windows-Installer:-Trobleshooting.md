@@ -14,4 +14,8 @@ Open regedit. Find and delete keys:
 HKEY_CLASSES_ROOT\Installer\Products\CF66AAA126027D4479D5BB7808A6CDA7
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Products\CF66AAA126027D4479D5BB7808A6CDA7
 
+Start new installation.
+
+2. Installer shows mwssage about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and lower security level.
+
 
