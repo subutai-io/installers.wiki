@@ -1,6 +1,6 @@
 In some cases special actions may be needed, we will try to describe it here.
 
-## Uninstaller hangs. 
+## Uninstaller hangs
 During uninstallation process You can see that Uninstall window or progress form is stacked. If nothing happens for period more than 5 minutes, iut means that product was not removed and it need to be removed manualy.
 
 First check if there are running Subutai processes: press Alt+Ctrl+Delete -> Task Manager and look for subutai-network-installer and uninstall-clean processes. Terminate processes if present.
