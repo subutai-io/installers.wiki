@@ -11,5 +11,7 @@ Run <Subutai installation directory>\bin\uninstall-clean.exe with Administrator 
 In some cases this will be enough - try to run installer again. If You received massage "Already installed" or installer runs, but shows message "Can not find Deployment.exe", previous version was not fully uninstalled and we need manually edit Windows Registry.
 
 Open regedit. Find and delete keys: 
+HKEY_CLASSES_ROOT\Installer\Products\CF66AAA126027D4479D5BB7808A6CDA7
+HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Products\CF66AAA126027D4479D5BB7808A6CDA7
 
 
