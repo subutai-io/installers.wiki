@@ -12,7 +12,7 @@
   
    5. DHCP server should present on local area network  
   
-   6. Subutai Social needs Oracle Virtual Box software version starting from 5.0.16. If You have older version, please uninstall it or upgrade yourself
+   6. Subutai Social needs Oracle Virtual Box software version starting from 5.0.16. If You have older version, please uninstall it or upgrade yourself before start to install Subutai 
   
    7. Reliable Internet connection needed to install and work with Subutai Social software.
  
