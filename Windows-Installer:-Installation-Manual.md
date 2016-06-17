@@ -58,7 +58,8 @@ Some antivirus software (Comodo for example) can prevent copying of files during
 On all virtual machines Hardware virtualization support should be configured on creation time. If configured later - will not work.  
 
 On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case.
-  
+
+Some issues are described here: https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting  
   
 ## 3. Installer Download  
 
