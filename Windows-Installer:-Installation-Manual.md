@@ -59,7 +59,7 @@ On all virtual machines Hardware virtualization support should be configured on 
 
 On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case.
 
-### Other issuses
+### 2.3  Other issues
 Some issues are described here: https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting and on this page too 
   
 ## 3. Installer Download  
