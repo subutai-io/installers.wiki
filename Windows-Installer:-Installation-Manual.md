@@ -108,7 +108,7 @@ Note: If after double-click on installer you see error window like this:
   
 ![nonworking installer](https://cloud.githubusercontent.com/assets/16958983/15652164/069ad08e-26a6-11e6-82cb-33cb62fa73a0.PNG)
 
-it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation.
+it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), clean registry with subutai-clean-reg.reg file (double click on it), which You can find in C:\temp directory (I already installed) or download here:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
