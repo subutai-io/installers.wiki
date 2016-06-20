@@ -112,8 +112,10 @@ it means that something prevents installer from running. Check if all antivirus/
 
 ###4.2  Download and Installation of needed software, second stage of Installation  
 
-When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection. If You see that step is running for a long time (more that 30 minutes for each step) - You can interrupt installation by simply closing window.  
+When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection, but normally not longer than 7-10 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
+Waiting for SSH running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
+
 ![Waiting for SSH](https://cloud.githubusercontent.com/assets/16958983/15532181/39aeef84-2280-11e6-98d1-99a0adb6be80.JPG)
 
 Note: After unsuccessful installation run Uninstall: Start->All Applications->Subutai folder->Uninstall or uninstall from Control Panel
