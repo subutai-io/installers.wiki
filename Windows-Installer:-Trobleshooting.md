@@ -15,10 +15,15 @@ Open regedit. Find and delete keys:
 HKEY_CLASSES_ROOT\Installer\Products\CF66AAA126027D4479D5BB7808A6CDA7
 HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Installer\UserData\S-1-5-18\Products\CF66AAA126027D4479D5BB7808A6CDA7
 
+Or download and run file: https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
+  
+If You already installed and deleted Subutai, You can find subutai-clean-registry.reg file in C:\temp directory.
+
 Start new installation.
 
 ## Installation requires Internet connection
-Installer shows message about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and lower security level.
+Installer shows message about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and load or reload any page.
+
   
   
 ## Installation process hangs on "Waiting for SSH" stage
