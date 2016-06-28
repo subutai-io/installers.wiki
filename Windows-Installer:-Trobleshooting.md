@@ -34,6 +34,10 @@ On Windows 7 this situation can arise if Hardware Virtualization support is not 
 ## Installation process hangs on "Running Installation Scripts" stage
 Check if other Subutai machines are running. Stop installation and uninstall. Turn off (or remove) all Subutai machines (machines with names like "subutai-yyymmddhhmm").
  
+##File Deployment.exe was not found
+Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
 
+##Installer does not run
+Sometimes installer starts, but nothing happen. Check if any Subutai process is running: installer, uninstall-clean-exe, preinstall-check.exe, Deployment.exe and kill it. Check if any anitivirus/antimalware software is running and stop it (for example, Commodo Internet Security prevents installer to run, it's necessary to kill 3 Commodo Internet Security processes before installation).
 
 
