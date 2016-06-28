@@ -40,4 +40,6 @@ Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut
 ##Installer does not run
 Sometimes installer starts, but nothing happen. Check if any Subutai process is running: installer, uninstall-clean-exe, preinstall-check.exe, Deployment.exe and kill it. Check if any anitivirus/antimalware software is running and stop it (for example, Commodo Internet Security prevents installer to run, it's necessary to kill 3 Commodo Internet Security processes before installation).
 
+##Import Master or Import Management running for a long time  
+Normally these stages run 6-10 minutes, but sometimes they can run much longer. To check if they are running and not stuck You can log in to virtual machine (user Ubuntu, password Ubuntu) and look in master_log or management_log files in user's Ubuntu home directory. You should see download percentage in these files or error messages. You can check files again after few seconds to see if download percentage increased.
 
