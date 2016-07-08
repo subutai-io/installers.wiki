@@ -23,11 +23,9 @@ Start new installation.
 
 ## Installation requires Internet connection
 Installer shows message about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and load or reload any page.
-
-  
   
 ## Installation process hangs on "Waiting for SSH" stage
-This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall.
+This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall. In very rare cases virtual machine can not start because of wrong network adapters settings, which make adapter not configurable. 
 
 On Windows 7 this situation can arise if Hardware Virtualization support is not allowed in BIOS.
 
@@ -35,11 +33,11 @@ On Windows 7 this situation can arise if Hardware Virtualization support is not 
 Check if other Subutai machines are running. Stop installation and uninstall. Turn off (or remove) all Subutai machines (machines with names like "subutai-yyymmddhhmm").
  
 ##File Deployment.exe was not found
-Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
+Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392. Check if any of Subutai process is running (subutai-network-installer, preinsatall-check, Deploynebt.exe, uninstall-check), or Windows Installer process is running - and kill it - or just restart Windows machine.
 
 ##Installer does not run
 Sometimes installer starts, but nothing happen. Check if any Subutai process is running: installer, uninstall-clean-exe, preinstall-check.exe, Deployment.exe and kill it. Check if any anitivirus/antimalware software is running and stop it (for example, Commodo Internet Security prevents installer to run, it's necessary to kill 3 Commodo Internet Security processes before installation).
 
 ##Import Master or Import Management running for a long time  
-Normally these stages run 6-10 minutes, but sometimes they can run much longer. To check if they are running and not stuck You can log in to virtual machine (user Ubuntu, password Ubuntu) and look in master_log or management_log files in user's Ubuntu home directory. You should see download percentage in these files or error messages. You can check files again after few seconds to see if download percentage increased.
+Normally these stages run 6-10 minutes, but sometimes they can run much longer. To check if they are running and not stuck You can log in to virtual machine (user ubuntu, password ubuntu) and look in master_log or management_log files in user's ubuntu home directory. You should see download percentage in these files or error messages. You can check files again after few seconds to see if download percentage increased.
 
