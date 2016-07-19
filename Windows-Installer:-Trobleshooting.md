@@ -25,9 +25,12 @@ Start new installation.
 Installer shows message about Internet connection needed but not available. If You sure You connected to Internet and Your connection is stable, try to open Internet Explorer and load or reload any page.
   
 ## Installation process hangs on "Waiting for SSH" stage
-This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall. In very rare cases virtual machine can not start because of wrong network adapters settings, which make adapter not configurable. 
+This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall. 
+ 
+In very rare cases virtual machine can not start because of wrong network adapters settings, which make adapter not configurable. In this case You can uninstall adapter - remove it in Device Manager and install again.
 
 On Windows 7 this situation can arise if Hardware Virtualization support is not allowed in BIOS.
+
 
 ## Installation process hangs on "Running Installation Scripts" stage
 Check if other Subutai machines are running. Stop installation and uninstall. Turn off (or remove) all Subutai machines (machines with names like "subutai-yyymmddhhmm").
