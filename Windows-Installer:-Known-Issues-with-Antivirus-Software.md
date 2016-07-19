@@ -1,4 +1,3 @@
-# Windows Installer: Known Issues with Antivirus Software 
 
 There are some antivirus engines which can show false positive on virus/malware checks:  
 
