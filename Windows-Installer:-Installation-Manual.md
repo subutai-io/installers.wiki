@@ -6,7 +6,7 @@
 
    2. 4 or more GB RAM  
 
-   3. At least 10 GB of free disk space (for virtual machine)  
+   3. At least 8 GB of free disk space (for virtual machine)  
   
    4. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
   
@@ -17,7 +17,7 @@
    7. Reliable Internet connection needed to install and work with Subutai Social software.
  
   
-Installer will install Subutai Social and required to it software:  
+Installer will install Subutai Social and required software:  
   
    1. Microsoft Visual Studio .Net Framework v.4.5 (on windows 7)  
 
@@ -35,9 +35,33 @@ Installer will install Subutai Social and required to it software:
 
    8. MinGW64 ssh and ssh-keygen  
 
-##2.  Known Issues  
+##2. Installation modes
+
+You can choose one of 3 options to install:  
+1. Trial: Resource host + management + client
+2. RH only - will install virtual machine only
+3. Client only: P2Pservice, SubutaiTray, Google chrome and E2E plugin
+
+Trial installation provide all software needed to start with Subutai Social, recommended.
+Client only installation is recommended if You are going to work with environments running on other hosts, and not going to create resource host or management host.
+"RH only" can be used to install few resourse hosts (and may be one management host) on your computer, recommended for advanced users.
+
+If You have installed Management host and need to install one or many resource hosts, actions should be:
+1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
+2. Do not remove virtual machines if You are going to use them! 
+3. Do not remove Subutai installation directory if You are not going to upgrade client!
+4. Run installation ("Trial" or "RH only")
+
+If You have installed Management Host(MH) or one or many Resource Hosts(RH) and want to install or upgrade client: 
+1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
+2. Do not remove virtual machines if You are going to use them! 
+3. Remove bin folder in Subutai installation directory (or all directory)
+4. Run installation "Client only".
+
+
+##3.  Known Issues  
   
-###2.1.  Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
+###3.1.  Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
   
 There are two antivirus engines which can show false positive on virus/malware checks: 
 
@@ -54,7 +78,7 @@ Some antivirus software (Comodo for example) can prevent copying of files during
 
 360 Total Security software should be turned off before uninstall too (~ 10 minutes).
 
-###2.2.  Virtual Machines  
+###3.2.  Virtual Machines  
   
 On all virtual machines Hardware virtualization support should be configured on creation time. If configured later - will not work.  
 
@@ -63,7 +87,7 @@ On Linux host virtual machines running on Oracle Virtual Box works as Hardware V
 ### 2.3  Other issues
 Some issues are described here: https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting and on this page too 
   
-## 3. Installer Download  
+## 4. Installer Download  
 
 Subutai Social Installer for Windows can be downloaded from Subutai Social site: https://subutai.io/installation.html or with direct link:  
   
@@ -77,9 +101,9 @@ Developers can install -dev or -master versions:
 
 If You are using Jiangmin antivirus/antimalware software, disable it for download and installation time as it can show fault positive (see Known Problems section).  
  
-## 4.  Installation  
+## 5.  Installation  
   
-### 4.1 Preinstallation Check, First Stage 
+### 5.1 Preinstallation Check, First Stage 
   
 If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also check that installation folder is empty (or does not exist). Remove it manually if exists (usually it is "C:\Subutai" folder).
 
@@ -111,7 +135,7 @@ Note: If after double-click on installer you see error window like this:
 
 it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), clean registry with subutai-clean-reg.reg file (double click on it), which You can find in C:\temp directory (I already installed) or download here:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
 
-###4.2  Download and Installation of needed software, second stage of Installation  
+###5.2  Download and Installation of needed software, second stage of Installation  
 
 When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection, but normally not longer than 7-10 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
@@ -121,7 +145,7 @@ Waiting for SSH running for more than 5 minutes means that virtual machine can n
 
 Note: After unsuccessful installation run Uninstall: Start->All Applications->Subutai folder->Uninstall or uninstall from Control Panel
  
-###4.3 Finishing Installation 
+###5.3 Finishing Installation 
 When all the installation steps performed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
  
 <picture>  
@@ -129,7 +153,7 @@ When all the installation steps performed You will see Installation Finished for
 It means that installation finished, but we still need to check if everything was installed successfully and works properly.  
   
   
-##5  Post-install actions  
+##6  Post-install actions  
   
 1. Log in to SubutaiTray with Your Hub credentials.  
 
@@ -151,7 +175,7 @@ Key creation:
 
 ![Key creation](https://cloud.githubusercontent.com/assets/16958983/15532196/41d3e1e2-2280-11e6-8873-4379ae93467d.JPG)
 
-5. Check System->About page. It should show  RH and  p2p versions. If something is missing (No RH connected for example), wait 1-2 minutes and refresh page. Repeat it 3-5 times with 2 minutes interval. If after 15-20 minutes it not changes -  uninstall Subutai and try to install it again. 
+7. Check System->About page. It should show  RH and  p2p versions. If something is missing (No RH connected for example), wait 1-2 minutes and refresh page. Repeat it 3-5 times with 2 minutes interval. If after 15-20 minutes it not changes -  uninstall Subutai and try to install it again. 
 
 ![About_Good](https://cloud.githubusercontent.com/assets/16958983/15568877/ff8c9e16-234f-11e6-8c39-56c560402141.JPG)  
   
