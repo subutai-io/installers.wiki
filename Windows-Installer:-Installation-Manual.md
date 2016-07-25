@@ -38,26 +38,25 @@ Installer will install Subutai Social and required software:
 ##2. Installation modes
 
 You can choose one of 3 options to install:  
-1. Trial: Resource host + management + client
-2. RH only - will install virtual machine only
-3. Client only: P2Pservice, SubutaiTray, Google chrome and E2E plugin
-
+1. Trial: Resource host + management + client  
+2. RH only - will install virtual machine only  
+3. Client only: P2Pservice, SubutaiTray, Google chrome and E2E plugin  
+  
 Trial installation provide all software needed to start with Subutai Social, recommended.
 Client only installation is recommended if You are going to work with environments running on other hosts, and not going to create resource host or management host.
-"RH only" can be used to install few resourse hosts (and may be one management host) on your computer, recommended for advanced users.
-
-If You have installed Management host and need to install one or many resource hosts, actions should be:
-1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
-2. Do not remove virtual machines if You are going to use them! 
-3. Do not remove Subutai installation directory if You are not going to upgrade client!
-4. Run installation ("Trial" or "RH only")
+"RH only" can be used to install few resourse hosts (and may be one management host) on your computer, recommended for advanced users.  
+  
+If You have installed Management host and need to install one or many resource hosts, actions should be:  
+1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall.  
+2. Do not remove virtual machines if You are going to use them!  
+3. Do not remove Subutai installation directory if You are not going to upgrade client!  
+4. Run installation ("Trial" or "RH only")  
 
 If You have installed Management Host(MH) or one or many Resource Hosts(RH) and want to install or upgrade client: 
 1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
 2. Do not remove virtual machines if You are going to use them! 
-3. Remove bin folder in Subutai installation directory (or all directory)
-4. Run installation "Client only".
-
+3. Remove bin folder in Subutai installation directory (or all directory)  
+4. Run installation "Client only".  
 
 ##3.  Known Issues  
   
