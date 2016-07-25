@@ -60,6 +60,7 @@ If You have installed Management Host(MH) or one or many Resource Hosts(RH) and 
 3. Remove bin folder in Subutai installation directory (or all directory)  
 4. Run installation "Client only".  
   
+After installation You need to start SubutaiTray (Subutai icon on desktop or in Start menu) and login into hub.  
 
 ##3.  Known Issues  
   
