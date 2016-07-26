@@ -1,6 +1,6 @@
 In some cases special actions may be needed, we will try to describe it here.
 
-## Uninstaller hangs
+## Uninstall hangs
 During uninstallation process You can see that Uninstall window or progress form is stacked. If nothing happens for period more than 5 minutes, iut means that product was not removed and it need to be removed manualy.
 
 First check if there are running Subutai processes: press Alt+Ctrl+Delete -> Task Manager and look for subutai-network-installer and uninstall-clean processes. Terminate processes if present.
@@ -27,7 +27,7 @@ Installer shows message about Internet connection needed but not available. If Y
 ## Installation process hangs on "Waiting for SSH" stage
 This stage can run for 2 minutes. If more - probably we have problems with virtual machine starting. Open VirtualBox manager and check machine state. If it is Powered Off for period longer than 2-3 minutes, start machine manually. Machine should start or You receive error message. If You received error message  - close installation window (it stops installation) and uninstall. 
  
-In very rare cases virtual machine can not start because of wrong network adapters settings, which make adapter not configurable. In this case You can uninstall adapter - remove it in Device Manager and install again.
+In very rare cases virtual machine can not start because of wrong network adapters settings, which make adapter not configurable. In this case You can uninstall adapter - remove it in Device Manager and install again. Reboot Windows.
 
 On Windows 7 this situation can arise if Hardware Virtualization support is not allowed in BIOS.
 
@@ -36,7 +36,8 @@ On Windows 7 this situation can arise if Hardware Virtualization support is not 
 Check if other Subutai machines are running. Stop installation and uninstall. Turn off (or remove) all Subutai machines (machines with names like "subutai-yyymmddhhmm").
  
 ##File Deployment.exe was not found
-Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392. Check if any of Subutai process is running (subutai-network-installer, preinsatall-check, Deploynebt.exe, uninstall-check), or Windows Installer process is running - and kill it - or just restart Windows machine.
+Run register cleaner, You can find it in C:\temp or download:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392.  
+Check if any of Subutai process is running (subutai-network-installer, preinsatall-check, Deployment.exe, uninstall-check), or Windows Installer process is running - and kill it - or just restart Windows machine.
 
 ##Installer does not run
 Sometimes installer starts, but nothing happen. Check if any Subutai process is running: installer, uninstall-clean-exe, preinstall-check.exe, Deployment.exe and kill it. Check if any anitivirus/antimalware software is running and stop it (for example, Commodo Internet Security prevents installer to run, it's necessary to kill 3 Commodo Internet Security processes before installation).
