@@ -51,15 +51,17 @@ If You have installed Management host and need to install one or many resource h
 1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall.  
 2. Do not remove virtual machines if You are going to use them!  
 3. Do not remove Subutai installation directory if You are not going to upgrade client!  
-4. Run installation ("Trial" or "RH only")  
+4. Run installation ("Trial" or "RH only") 
 
 If You have installed Management Host(MH) or one or many Resource Hosts(RH) and want to install or upgrade client: 
   
 1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
 2. Do not remove virtual machines if You are going to use them!  
 3. Remove bin folder in Subutai installation directory (or all directory)  
-4. Run installation "Client only".  
-  
+4. Run installation "Client only"  
+ 
+Note: if You are upgrading, do not change installation directory.
+ 
 After installation You need to start SubutaiTray (Subutai icon on desktop or in Start menu) and login into hub.  
 
 ##3.  Known Issues  
