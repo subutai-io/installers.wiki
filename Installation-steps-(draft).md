@@ -13,6 +13,8 @@ In case of stuck we need a tool to define it and do something (repeat step or ca
 1.1.4. Check RAM  
 
 1.1.5. Check VTx  
+  
+And we could allow user to set amount of recourses (CPU/RAM) he/she can give to VM
 
 ### 1.2. Check prerequisites 
 1.2.1. For windows for current installer   
