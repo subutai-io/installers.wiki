@@ -45,6 +45,7 @@ Download can fail or stuck, need to handle this
 4.1. Unzip *.zip files into <installdir>\bin  
 4.2. Install programs from files (*.exe, *.msi)  
 4.3. Create Shortcuts for Subutai 
+
 4.4. Add TAP\bin, VirtualBox, Subutai\bin ans Subutai\bin\tray to $Path(%Path%)
   
 ## 5. Creating VM  
