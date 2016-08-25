@@ -39,13 +39,16 @@ Framework 4.5. If not - Install it. If installation of prerequisites fails - ins
  
 
 ## 3. Download files according to list  
-Download can fail or stuck, need to handle this
+Download can fail or stuck, need to handle this 
+If file exists - check it's md5sum and download only in case if sums for  local file and file on kurjun not match
 
 ## 4. Installing from files downloaded  
 4.1. Unzip *.zip files into <installdir>\bin  
 4.2. Install programs from files (*.exe, *.msi)  
 4.3. Create Shortcuts for Subutai  
 4.4. Add TAP\bin, VirtualBox, Subutai\bin ans Subutai\bin\tray to $Path(%Path%)
+
+For TAP, VCRedist(maybe other) and VirtualBox we need to put is_installed_with_Subutai flag (or installation date or something - need to think) - we need it for uninstall procedure - application will be uninstalled if we installed it (app was not installed on user's machine before)
   
 ## 5. Creating VM  
 5.1. Import Snappy  
