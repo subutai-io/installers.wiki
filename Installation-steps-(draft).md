@@ -39,7 +39,7 @@ Framework 4.5. If not - Install it. If installation of prerequisites fails - ins
  
 
 ## 3. Download files according to list  
-download can fail or stuck
+Download can fail or stuck, need to handle this
 
 ## 4. Installing from files downloaded  
 4.1. Unzip *.zip files into <installdir>\bin  
