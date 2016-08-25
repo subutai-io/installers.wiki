@@ -10,7 +10,8 @@ In case of stuck we need a tool to define it and do something (repeat step or ca
 #### 1.1.4. Check RAM
 #### 1.1.5. Check VTx
 ### 1.2. Check prerequisites
-#### 1.2.1. For windows for current installer: Framework 4.5. If not - Install
+#### 1.2.1. For windows for current installer 
+: Framework 4.5. If not - Installation fails with warning
 #### 1.2.2. Virtualbox >=5.0.16 or not installed. If not - cancel
 
 ## 2. Form download list (example for Windows) according to SW installed, branch(prod, -dev, -master) and installation type (RH, MH, SubutaiTray only)
