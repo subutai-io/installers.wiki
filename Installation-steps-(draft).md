@@ -5,22 +5,36 @@ In case of stuck we need a tool to define it and do something (repeat step or ca
 ## 1. Preinstall step
 ### 1.1. Check if we can install 
 1.1.1 Check if System is  x64 
-1.1.2. Check OS version 
-1.1.3. Check CPUs (>=2) 
-1.1.4. Check RAM 
-1.1.5. Check VTx 
-### 1.2. Check prerequisites
-1.2.1. For windows for current installer  
-Framework 4.5. If not - Installation fails with warning  
-1.2.2. Virtualbox >=5.0.16 or not installed. If not - cancel  
+ 
+1.1.2. Check OS version  
 
-## 2. Form download list (example for Windows) according to SW installed, branch(prod, -dev, -master) and installation type (RH, MH, SubutaiTray only)
-### 2.1. Check if TAP drivers installed, if not - add to list  
-### 2.2. Check if VCredistx64 is  installed, if not - add to list  
-### 2.3. Check if Chrome is installed, if not - add to list  
-### 2.4. Check if VirtualBox is installed, if not - add to list  
-### 2.5. Depending on branch add .snap to list  
-### 2.6. Depending on installation type define need to include snappy.ova, chrome, TAP, VCredist, Virtualbox to list  
+1.1.3. Check CPUs (>=2)  
+
+1.1.4. Check RAM  
+
+1.1.5. Check VTx  
+
+### 1.2. Check prerequisites 
+1.2.1. For windows for current installer   
+
+Framework 4.5. If not - Installation fails with warning   
+
+1.2.2. Virtualbox >=5.0.16 or not installed. If not - cancel   
+
+
+## 2. Form download list (example for Windows) according to SW installed, branch(prod, -dev, -master) and installation type (RH, MH, SubutaiTray only) 
+2.1. Check if TAP drivers installed, if not - add to list  
+
+2.2. Check if VCredistx64 is  installed, if not - add to list 
+  
+2.3. Check if Chrome is installed, if not - add to list   
+
+2.4. Check if VirtualBox is installed, if not - add to list  
+  
+2.5. Depending on branch add .snap to list   
+
+2.6. Depending on installation type define need to include snappy.ova, chrome, TAP, VCredist, Virtualbox to list  
+ 
 
 ## 3. Download files according to list  
 download can fail or stuck
