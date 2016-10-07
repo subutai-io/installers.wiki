@@ -18,6 +18,6 @@
 If You requested to delete software - TAP-Windows or Oracle VirtualBox - check if it was deleted (`<system drive>\Program Files\TAP-Windows`, `<system drive>\Program Files\Oracle\VirtualBox`)  
 
 6. Shortcuts:
-Check if Subutai Shortcuts removed from Desktop, "Start Menu:, Startup, Programs, . Folder "Start Menu"\Subutai should be deleted.
+Check if Subutai Shortcuts removed from Desktop, "Start Menu:, Startup, Programs. Folder "Start Menu"\Subutai should be deleted.
 
    
