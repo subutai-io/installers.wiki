@@ -23,7 +23,8 @@ Check if Subutai Shortcuts removed from Desktop, "Start Menu:, Startup, Programs
 7. Firewall rules
 Check if firewall rules for p2p and are deleted:
 Open `Control Panel->Windows Firewall->Advanced Settings->Inbound rules`  
-Check that rules are not listed:
+Check that rules are not listed:  
+
    p2p_in  
 
    p2p_s_in  
