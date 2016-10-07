@@ -1,0 +1,23 @@
+1. Environment variables:
+   %Path%: check if `<install dir>Subutai\bin` and `<install dir>Subutai\bin\tray` were removed  
+   %Subutai%: removed
+
+2. Control Panel - Programs and Features 
+   Subutai is not listed
+
+3. Directories:
+   `<install dir>Subutai\home` removed
+   `<system drive>\Users\<username>\.ssh\known_hosts` removed  
+   If requested:
+   `<install dir>Subutai\` removed. Note: uninstall after failed installation will not remove `<install dir>Subutai\bin`  directory (some files can not be removed during uninstall). Remove it manually after uninstall finished. Remember: You can leave Subutai directory if are going to install again, in this case installer will download file only if it was changed. But `<install dir>Subutai\bin` should be deleted manually if You downloaded new installer.
+
+4. Services:
+"Subutai Social P2P service" should not be listed in services (refresh)
+
+5. Software:
+If You requested to delete software - TAP-Windows or Oracle VirtualBox - check if it was deleted (`<system drive>\Program Files\TAP-Windows`, `<system drive>\Program Files\Oracle\VirtualBox`)  
+
+6. Shortcuts:
+Check if Subutai Shortcuts removed from Desktop, "Start Menu:, Startup, Programs, . Folder "Start Menu"\Subutai should be deleted.
+
+   
