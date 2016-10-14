@@ -1,6 +1,6 @@
 ## Subutai Social Software Installation Manual for Windows Systems 
   
-1.  Subutai Social software can be installed on x64 windows systems starting from Windows 7. Hardware requirements include:  
+1.  Subutai Social software can be installed on x64 windows systems: Win7(Eng),Win8, Win 8.1, Win 10. Hardware requirements include:  
   
    1. 2 or more processors/cores  
 
@@ -12,7 +12,7 @@
   
    5. DHCP server should present on local area network  
   
-   6. Subutai Social needs Oracle Virtual Box software version starting from 5.0.16. If You have older version, please uninstall it or upgrade yourself before start to install Subutai 
+   6. Subutai Social needs Oracle Virtual Box software version starting from 5.1.0. If You have older version, please uninstall it or upgrade yourself before start to install Subutai 
   
    7. Reliable Internet connection needed to install and work with Subutai Social software.
  
@@ -23,7 +23,7 @@ Installer will install Subutai Social and required software:
 
    2. SubutaiTray  
 
-   3. P2P Network Service  
+   3. Subutai Social P2P Network Service  
   
    4. Google chrome browser with E2E plugin  
   
@@ -38,7 +38,7 @@ Installer will install Subutai Social and required software:
 ##2. Installation modes
 
 You can choose one of 3 options to install:  
-1. Trial: Resource host + management + client  
+1. Full: Resource host + management + client  
 2. RH only - will install virtual machine only  
 3. Client only: P2Pservice, SubutaiTray, Google chrome and E2E plugin  
   
@@ -51,7 +51,7 @@ If You have installed Management host and need to install one or many resource h
 1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall.  
 2. Do not remove virtual machines if You are going to use them!  
 3. Do not remove Subutai installation directory if You are not going to upgrade client!  
-4. Run installation ("Trial" or "RH only") 
+4. Run installation ("Full" or "RH only") 
 
 If You have installed Management Host(MH) or one or many Resource Hosts(RH) and want to install or upgrade client: 
   
