@@ -75,7 +75,7 @@ There are two antivirus engines which can show false positive on virus/malware c
 
   2. Qihoo-360 (360 Total Security, https://www.360totalsecurity.com/en/) shows positive (HEUR/QVM03.0.0000.Malware.Gen) for all Visual Studio compiled .exe without digital signature. 
 
-  3. Yahoo can show positive Riskware.Hoax! for subutai-network-installer*.exe.  
+  3. Zillya (Ukraine) can show positive for Dropper.Dinwod.Win32.2970 (supposed risk) for installer (subutai-network-installer*.exe).   
 
 So turn off these antivirus software for time of download/installation of Subutai Social software. 
 
@@ -110,9 +110,9 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 ### 5.1 Preinstallation Check, First Stage 
   
-If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also check that installation folder is empty (or does not exist). Remove it manually if exists (usually it is "C:\Subutai" folder).
+If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also check that installation folder is empty or does not exist in case if You did not installed Subutai before. Remove it manually if exists (usually it is "C:\Subutai" folder). NOTE: If You installed Subutai before and want to install in the same folder, remove only bin directory - it can save time for new installation - files will be downloaded only if changed.
 
-Double click downloaded file to start installation. You will see installer window and appearing Preinstall Form after some time.   
+Double click downloaded file to start installation. You will see installer window, this is first stage on installation, after it finished (do not clear "Launch Subutai" checkbox!), second - main - part of installation begins. You will see Preinstall Form after some time.   
   
 ![Start Install form](https://cloud.githubusercontent.com/assets/16958983/15532175/34c0bfa2-2280-11e6-81c1-b8ed51a4c213.JPG)  
 
@@ -138,11 +138,11 @@ Note: If after double-click on installer you see error window like this:
   
 ![nonworking installer](https://cloud.githubusercontent.com/assets/16958983/15652164/069ad08e-26a6-11e6-82cb-33cb62fa73a0.PNG)
 
-it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), clean registry with subutai-clean-reg.reg file (double click on it), which You can find in C:\temp directory (I already installed) or download here:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
+it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), clean registry with subutai-clean-reg.reg file (double click on it), which You can find in C:\temp directory (If already installed) or download here:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
 
 ###5.2  Download and Installation of needed software, second stage of Installation  
 
-When the Preinstall Check form is closed installer will be closed in a few seconds after, it will execute cleanup and the second stage of Installation will start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 30 minutes and more depending on Internet connection, but normally not longer than 7-10 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
+When the Preinstall Check form is closed in a few seconds after, it will execute cleanup and the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 40 minutes and more depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
 Waiting for SSH running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
 
