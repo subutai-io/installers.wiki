@@ -7,7 +7,9 @@
 
 3. Directories:
    `<install dir>Subutai\home` removed
-   `<system drive>\Users\<username>\.ssh\known_hosts` removed  
+   `<system drive>\Users\<username>\.ssh\known_hosts` removed 
+   `<system drive>\temp\Subutai_Log\uninstall-clean.exe` removed, only last logs exist
+ 
    If requested:
    `<install dir>Subutai\` removed. Note: uninstall after failed installation will not remove `<install dir>Subutai\bin`  directory (some files can not be removed during uninstall). Remove it manually after uninstall finished. Remember: You can leave Subutai directory if are going to install again, in this case installer will download file only if it was changed. But `<install dir>Subutai\bin` should be deleted manually if You downloaded new installer.
 
