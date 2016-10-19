@@ -6,7 +6,7 @@
 
    2. 4 or more GB RAM  
 
-   3. At least 8 GB of free disk space (for virtual machine)  
+   3. At least 3 GB of free disk space (for virtual machine, can grow)  
   
    4. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
   
