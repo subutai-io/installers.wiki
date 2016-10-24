@@ -171,7 +171,9 @@ When all the installation steps completed You will see Installation Finished for
 It means that installation successfully finished, but we still need to check if everything was installed successfully and works properly (See Post-install actions below) and find Tutorials here: https://subutai.io/first-launch.html 
 
 If installation cancelled by user, You will see  
+  
 ![Installation Cancelled](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Cancelled.PNG) 
+
 If installation failed by another reason, You will see "Installation failed" banner.
 
 Click on it and uninstall procedure will start (some files could be installed before cancelling or faulted).
