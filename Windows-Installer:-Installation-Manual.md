@@ -113,19 +113,19 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
 Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if changed since last download.
 
 Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
-01
-  
-02 
+https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/01_Before%20installation.PNG  
+
+https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/03_VS_Installer.PNG 
 
 First phase of installation starts. Installer copies files needed for installation, allows to define installation directory, adds Subutai keys to Windows Registry, registers Subutai(so You can see it in Control Panel-Programs and features) and starts second stage of installation.
   
-05
+https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/05_VS_Installer.PNG
   
 Close first phase installer when Close button becomes active.  
   
 After it first stage finished, second - main - part of installation begins.  
   
-06  Good win8
+https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/06_Confirm_Form.PNG  
  
 There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
    
@@ -168,7 +168,7 @@ Waiting for SSH running for more than 5 minutes means that virtual machine can n
  
 ###5.3 Finishing Installation 
 When all the installation steps completed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
-10 
+https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Complete.PNG 
 
 It means that installation finished, but we still need to check if everything was installed successfully and works properly.  
   
