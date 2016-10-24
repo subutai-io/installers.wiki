@@ -8,12 +8,25 @@
   
 #2. Uninstall Process
 Unistall starts with Message Box asking if You really want to uninstall, click Yes. Uninstall process bar form appears: 
-![Uninstall form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/75_Uninstall_Form.PNG) 
+![Uninstall form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/75_Uninstall_Form.PNG). You will see some more message boxes during uninstall process.
 
 This form shows steps of uninstall process.
 After TAP interfaces removed, It will show message box asking if it should remove TAP-Windows software. If You do not use VPN and will not install Subutai software again, click Yes. 
 
 ![Uninstall TAP](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/76_Uninstall_Remove_TAP.PNG)  
+ 
+When You will be asked if to remove subutai-xxxxxxxxxxxxxx virtual machine, click yes. Always remove subutai VM with uninstaller or using Oracle Virtual Box GUI.
+
+After subutai virtual machine removing You will be asked if Oracle Virtual Box software need to be removed.  
+![Remove Oracle VB](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/77_Uninstall_Remove_VBox.PNG)  
+  
+Do not remove if You planning to install Subutai again or using other virtual machines. Native uninstaller for Oracle VirtualBox will start. 
+NOTE: Do NOT remove Oracle VirtualBox software if uninstalling from Control Panel!  
+
+
+
+ 
+
 
 
 
