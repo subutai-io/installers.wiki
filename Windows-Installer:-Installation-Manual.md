@@ -188,8 +188,12 @@ Click on it and uninstall procedure will start (some files could be installed be
    
 ![Monitor good](https://cloud.githubusercontent.com/assets/16958983/15532157/1f29a29e-2280-11e6-8770-c4c6078c1e6b.JPG)  
   
-If no - wait for 1-2 minutes and check again. Try it 3-5 times. 
-Also try: Go to Resourse Host menu, "Remove" RH: 
+If You see page without monitoring data - try to receive it.  
+    
+![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
+   
+Wait for 1-2 minutes and check again. Try it 3-5 times. 
+Also try the next: Go to Resourse Host menu, "Remove" RH: 
 
 ![no monitoring data to do](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/82_no_monitorig_to_do.png)  
 
@@ -198,9 +202,6 @@ Update page (press F5) 3-5 times. Monitoring data should appear on Monitoring pa
 If it did not help - try to reload subutai virtual machine, wait ~ 5 minutes and launch Subutai Social console again.  
   
 If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again.
-   
-![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
-   
 4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check if plugin was installed and enable it in Chrome Control->Settings->Extentions. If You did not find E2E plugin on Extentions Page,  check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
    
 ![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG)
