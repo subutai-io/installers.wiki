@@ -185,10 +185,19 @@ Click on it and uninstall procedure will start (some files could be installed be
 2. You can find SubutaiTray in the right lower corner. Right click on tray icon to see menu. First we should connect to Subutai console with browser - click on Launch->Launch SS Console. If everything is going well You will see Subutai Social Login page. Log in as username - "admin" with password - "secret" credentials. You should see Monitor Page.  
    
 3. If You see some colored graphics on page, it means that probably everything was installed and is working properly.   
-.   
+   
 ![Monitor good](https://cloud.githubusercontent.com/assets/16958983/15532157/1f29a29e-2280-11e6-8770-c4c6078c1e6b.JPG)  
   
-If no - wait for 1-2 minutes and check again. Try it 3-5 times. If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again.
+If no - wait for 1-2 minutes and check again. Try it 3-5 times. 
+Also try: Go to Resourse Host menu, "Remove" RH: 
+
+![no monitoring data to do](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/82_no_monitorig_to_do.png)  
+
+Update page (press F5) 3-5 times. Monitoring data should appear on Monitoring page. 
+ 
+If it did not help - try to reload subutai virtual machine, wait ~ 5 minutes and launch Subutai Social console again.  
+  
+If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again.
    
 ![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
    
