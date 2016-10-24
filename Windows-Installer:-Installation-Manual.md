@@ -110,25 +110,35 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 ### 5.1 Preinstallation Check, First Stage 
   
-If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also check that installation folder is empty or does not exist in case if You did not installed Subutai before. Remove it manually if exists (usually it is "C:\Subutai" folder). NOTE: If You installed Subutai before and want to install in the same folder, remove only bin directory - it can save time for new installation - files will be downloaded only if changed.
+Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if changed since last download.
 
-Double click downloaded file to start installation. You will see installer window, this is first stage on installation, after it finished (do not clear "Launch Subutai" checkbox!), second - main - part of installation begins. You will see Preinstall Form after some time.   
+Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
+01
   
-![Start Install form](https://cloud.githubusercontent.com/assets/16958983/15532175/34c0bfa2-2280-11e6-81c1-b8ed51a4c213.JPG)  
+02 
 
+First phase of installation starts. Installer copies files needed for installation, allows to define installation directory, adds Subutai keys to Windows Registry, registers Subutai(so You can see it in Control Panel-Programs and features) and starts second stage of installation.
+  
+05
+  
+Close first phase installer when Close button becomes active.  
+  
+After it first stage finished, second - main - part of installation begins.  
+  
+06  Good win8
+ 
 There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
+   
+07 Bad win 8  
   
-![cannot install](https://cloud.githubusercontent.com/assets/16958983/15532164/2b2504d0-2280-11e6-94a2-a85703344410.JPG)
-
+But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
-But for Windows 7 we can not define if Hardware Virtualization support enabled or not.   
-  
-![Preinstall Win 7](https://cloud.githubusercontent.com/assets/16958983/15532163/298be904-2280-11e6-9ecb-c2ad6ece9442.JPG)  
+08 good win 7  
   
 In this case You can:  
 
-  1. Press Next button and cancel installation (close Installer window). In this case You may need to perform uninstall as some changes were done in Your system. You can do it from Start->All Applications->Subutai folder->Uninstall or from Control Panel.
-  2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). In this case You will see the step "Waiting for SSH" is running more that 10-15 minutes. Close Installer window and uninstall properly.
+  1. Close form and cancel installation (close Installer window). In this case You may see that uninstall starts as some changes were done in Your system. See Uninstall section.
+  2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). If You see the step "Waiting for SSH" is running more that 10-15 minutes, close Installer window and uninstall.
   
 To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can download and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592. 
 
@@ -138,22 +148,27 @@ Note: If after double-click on installer you see error window like this:
   
 ![nonworking installer](https://cloud.githubusercontent.com/assets/16958983/15652164/069ad08e-26a6-11e6-82cb-33cb62fa73a0.PNG)
 
-it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), clean registry with subutai-clean-reg.reg file (double click on it), which You can find in C:\temp directory (If already installed) or download here:  https://cdn.subut.ai:8338/kurjun/rest/file/get?id=6cfde7be3eed1346ab8452b60457d392
+it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), run uninstall-clean.exe (You can find it in <SysDrive>\temp\Subutai_Log) (If already installed) or download here:  https://cdn.subut.ai:8338/kurjun/  
+
+Choose installation type (Full, RH only, Client only). Do not change installation directory!  
+
+Push Install button to start components download and  installation.
 
 ###5.2  Download and Installation of needed software, second stage of Installation  
 
-When the Preinstall Check form is closed in a few seconds after, it will execute cleanup and the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step. This Stage can run for 40 minutes and more depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
+When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
+09 
+
+This Stage can run for 40 minutes and more depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
 Waiting for SSH running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
 
 ![Waiting for SSH](https://cloud.githubusercontent.com/assets/16958983/15532181/39aeef84-2280-11e6-98d1-99a0adb6be80.JPG)
 
-Note: After unsuccessful installation run Uninstall: Start->All Applications->Subutai folder->Uninstall or uninstall from Control Panel
  
 ###5.3 Finishing Installation 
-When all the installation steps performed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
- 
-<picture>  
+When all the installation steps completed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
+10 
 
 It means that installation finished, but we still need to check if everything was installed successfully and works properly.  
   
