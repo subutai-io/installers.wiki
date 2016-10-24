@@ -112,7 +112,7 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if changed since last download.
 
-Right click downloaded file and Run as Administrator. You will see start window![Cannot install](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/07_Confirm_Form_bad.PNG), asking if You really want to install. Click Yes.  
+Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
 ![Run installer](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/00_Z_Box.PNG)
 
 ![Start installation](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/01_Before%20installation.PNG ) 
