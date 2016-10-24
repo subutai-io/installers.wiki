@@ -112,7 +112,8 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if changed since last download.
 
-Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
+Right click downloaded file and Run as Administrator. You will see start window![Cannot install](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/07_Confirm_Form_bad.PNG), asking if You really want to install. Click Yes.  
+![Run installer](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/00_Z_Box.PNG)
 
 ![Start installation](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/01_Before%20installation.PNG ) 
 
@@ -129,11 +130,11 @@ After it first stage finished, second - main - part of installation begins.
  
 There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
    
-07 Bad win 8 
+![Cannot install](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/07_Confirm_Form_bad.PNG)
   
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
-08 good win 7  
+![Preinstall Form Win 7](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/08_Confirm_Form_Win7.PNG)
   
 In this case You can:  
 
@@ -159,19 +160,21 @@ Push Install button to start components download and  installation.
 When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
 ![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
 
-This Stage can run for 40 minutes and more depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
+This Stage can run for 40 minutes depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
-Waiting for SSH running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
+"Waiting for SSH" step running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
 
-![Waiting for SSH](https://cloud.githubusercontent.com/assets/16958983/15532181/39aeef84-2280-11e6-98d1-99a0adb6be80.JPG)
-
- 
 ###5.3 Finishing Installation 
 When all the installation steps completed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
 ![Installation completed](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Complete.PNG) 
 
-It means that installation finished, but we still need to check if everything was installed successfully and works properly.  
-  
+It means that installation successfully finished, but we still need to check if everything was installed successfully and works properly (See Post-install actions below) and find Tutorials here: https://subutai.io/first-launch.html 
+
+If installation cancelled by user, You will see  
+![Installation Cancelled](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Cancelled.PNG) 
+If installation failed by another reason, You will see "Installation failed" banner.
+
+Click on it and uninstall procedure will start (some files could be installed before cancelling or faulted).
   
 ##6  Post-install actions  
   
