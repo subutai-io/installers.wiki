@@ -200,7 +200,11 @@ Key creation:
 
 7. Check System->About page. It should show  RH and  p2p versions. If something is missing (No RH connected for example), wait 1-2 minutes and refresh page. Repeat it 3-5 times with 2 minutes interval. If after 15-20 minutes it not changes -  uninstall Subutai and try to install it again. 
 
-![About_Good](https://cloud.githubusercontent.com/assets/16958983/15568877/ff8c9e16-234f-11e6-8c39-56c560402141.JPG)  
+![About_Good](https://cloud.githubusercontent.com/assets/16958983/15568877/ff8c9e16-234f-11e6-8c39-56c560402141.JPG)
+  
+  
+##7. Uninstall
+Uninstall process described here: https://github.com/subutai-io/installers/wiki/Windows:-Uninstall-Subutai-Social-Software  
   
 
 
