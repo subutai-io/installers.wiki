@@ -27,7 +27,7 @@ NOTE: Do NOT remove Oracle VirtualBox software if uninstalling from Control Pane
   
 Finally You will be asked if delete installation folder. Do not delete if planning to install Subutai again. Folder can not be completely removed during uninstall process (bin/ directory), so please check and remove it manually after uninstall finishes.  
  
-
+How to check if everything was removed: https://github.com/subutai-io/installers/wiki/Windows:-Check-if-Subutai-uninstalled-properly 
 
 
  
