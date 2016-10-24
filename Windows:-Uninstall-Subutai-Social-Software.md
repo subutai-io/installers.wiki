@@ -12,6 +12,9 @@ Unistall starts with Message Box asking if You really want to uninstall, click Y
 
 This form shows steps of uninstall process.
 After TAP interfaces removed, It will show message box asking if it should remove TAP-Windows software. If You do not use VPN and will not install Subutai software again, click Yes. 
-![Uninstall TAP](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/76_Uninstall_Remove_TAP.PNG)
+
+![Uninstall TAP](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/76_Uninstall_Remove_TAP.PNG)  
+
+
 
 
