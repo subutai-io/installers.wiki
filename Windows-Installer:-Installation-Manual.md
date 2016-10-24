@@ -157,7 +157,7 @@ Push Install button to start components download and  installation.
 ###5.2  Download and Installation of needed software, second stage of Installation  
 
 When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
-09 
+![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
 
 This Stage can run for 40 minutes and more depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
