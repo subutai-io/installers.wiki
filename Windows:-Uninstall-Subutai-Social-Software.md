@@ -20,8 +20,13 @@ When You will be asked if to remove subutai-xxxxxxxxxxxxxx virtual machine, clic
 After subutai virtual machine removing You will be asked if Oracle Virtual Box software need to be removed.  
 ![Remove Oracle VB](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/77_Uninstall_Remove_VBox.PNG)  
   
-Do not remove if You planning to install Subutai again or using other virtual machines. Native uninstaller for Oracle VirtualBox will start. 
+Do not remove if You planning to install Subutai again or using other virtual machines. Native uninstaller for Oracle VirtualBox will start.  
+  
+
 NOTE: Do NOT remove Oracle VirtualBox software if uninstalling from Control Panel!  
+  
+Finally You will be asked if delete installation folder. Do not delete if planning to install Subutai again. Folder can not be completely removed during uninstall process (bin/ directory), so please check and remove it manually after uninstall finishes.  
+ 
 
 
 
