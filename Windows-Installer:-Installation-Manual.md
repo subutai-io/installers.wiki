@@ -201,7 +201,9 @@ Update page (press F5) 3-5 times. Monitoring data should appear on Monitoring pa
  
 If it did not help - try to reload subutai virtual machine, wait ~ 5 minutes and launch Subutai Social console again.  
   
-If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again.
+If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again. 
+ 
+
 4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check if plugin was installed and enable it in Chrome Control->Settings->Extentions. If You did not find E2E plugin on Extentions Page,  check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
    
 ![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG)
