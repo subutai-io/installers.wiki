@@ -68,7 +68,7 @@ After installation You need to start SubutaiTray (Subutai icon on desktop or in 
   
 ###3.1.  Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
   
-There are two antivirus engines which can show false positive on virus/malware checks: 
+There are some antivirus engines which can show false positive on virus/malware checks: 
 
   1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe). 
 
@@ -110,7 +110,7 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 ### 5.1 Preinstallation Check, First Stage 
   
-Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if changed since last download.
+Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if were changed since last download.
 
 Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
 ![Run installer](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/00_Z_Box.PNG)
@@ -159,6 +159,8 @@ Push Install button to start components download and  installation.
 
 When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
 ![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
+
+You can be asked if TAP drivers should be installed or should be rules added for VirtualBox - answer "Yes".
 
 This Stage can run for 40 minutes depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
