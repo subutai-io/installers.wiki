@@ -8,13 +8,15 @@
 
    3. At least 3 GB of free disk space (for virtual machine, can grow)  
   
-   4. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
+   4. Windows 7-Eng, Windows 8, 8.1, 10  
   
-   5. DHCP server should present on local area network  
+   5. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
   
-   6. Subutai Social needs Oracle Virtual Box software version starting from 5.1.0. If You have older version, please uninstall it or upgrade yourself before start to install Subutai 
+   6. DHCP server should present on local area network  
   
-   7. Reliable Internet connection needed to install and work with Subutai Social software.
+   7. Subutai Social needs Oracle Virtual Box software version starting from 5.1.0. If You have older version, please uninstall it or upgrade yourself before start to install Subutai 
+  
+   8. Reliable Internet connection needed to install and work with Subutai Social software.
  
   
 Installer will install Subutai Social and required software:  
