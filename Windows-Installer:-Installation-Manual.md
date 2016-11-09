@@ -136,11 +136,11 @@ After it first stage finished, second - main - part of installation begins.
  
 There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
    
-![Cannot install](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/07_Confirm_Form_bad.PNG)
+![Cannot install win 10](https://github.com/subutai-io/installers/blob/master/windows/screenshots/07_Confirm_Form_bad.PNG) 
   
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
-![Preinstall Form Win 7](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/08_Confirm_Form_Win7.PNG)
+![Preinstall Form Win 7](https://github.com/subutai-io/installers/blob/master/windows/screenshots/08_Confirm_Form_Win7.PNG) 
   
 In this case You can:  
 
@@ -166,7 +166,17 @@ Push Install button to start components download and  installation.
 When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
 ![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
 
+During installation process You can be asked two times, so be carefull:
+
 You can be asked if TAP drivers should be installed or should be rules added for VirtualBox - answer "Yes".
+ 
+![TAP install](https://github.com/subutai-io/installers/blob/master/windows/screenshots/84_InstallTAP.PNG) 
+ 
+And second time - on Windows 7 during Oracle VirtualBox installation: 
+ 
+![Cannot rename connection](https://github.com/subutai-io/installers/blob/master/windows/screenshots/83_CannotCreateConnection.PNG) 
+ 
+Answer "Yes" in both cases. 
 
 This Stage can run for 40 minutes depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
   
