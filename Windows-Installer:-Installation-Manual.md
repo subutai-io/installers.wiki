@@ -170,7 +170,7 @@ During installation process You can be asked two times, so be carefull:
 
 You can be asked if TAP drivers should be installed or should be rules added for VirtualBox - answer "Yes".
  
-![TAP install](https://github.com/subutai-io/installers/blob/master/windows/screenshots/84_InstallTAP.PNG) 
+![TAP install](https://github.com/subutai-io/installers/blob/master/windows/screenshots/84_InstallTAP_1.PNG) 
  
 And second time - on Windows 7 during Oracle VirtualBox installation: 
  
