@@ -151,12 +151,6 @@ To avoid that Windows 7 users should check HW virtualization themselves before i
 
 Note: Hardware Virtualization support must be enabled even if You are installing Subutai on virtual machine.  
   
-Note: If after double-click on installer you see error window like this:  
-  
-![nonworking installer](https://cloud.githubusercontent.com/assets/16958983/15652164/069ad08e-26a6-11e6-82cb-33cb62fa73a0.PNG)
-
-it means that something prevents installer from running. Check if all antivirus/SmartScreen software is disabled for time of installation, check if no Subutai or  installer processes are running in Task Manager (sometimes it's better to reload system), run uninstall-clean.exe (You can find it in <SysDrive>\temp\Subutai_Log) (If already installed) or download here:  https://cdn.subut.ai:8338/kurjun/  
-
 Choose installation type (Full, RH only, Client only). Do not change installation directory!  
 
 Push Install button to start components download and  installation.
