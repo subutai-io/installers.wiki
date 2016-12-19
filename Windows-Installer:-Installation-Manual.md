@@ -155,7 +155,7 @@ Choose installation type (Full, RH only, Client only). Do not change installatio
 
 Push Install button to start components download and  installation.
 
-###5.2  Download and Installation of needed software, second stage of Installation  
+###5.2  Downloading and Installing of needed software, second stage of Installation  
 
 When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
 ![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
@@ -166,13 +166,13 @@ You can be asked if TAP drivers should be installed or should be rules added for
  
 ![TAP install](https://github.com/subutai-io/installers/blob/master/windows/screenshots/84_InstallTAP_1.PNG) 
  
-And second time - on Windows 7 during Oracle VirtualBox installation: 
+And second time - during Oracle VirtualBox installation: 
  
 ![Cannot rename connection](https://github.com/subutai-io/installers/blob/master/windows/screenshots/83_CannotCreateConnection.PNG) 
  
 Answer "Yes" in both cases. 
 
-This Stage can run for 40 minutes depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by simply closing window.  
+This Stage can run for 40 minutes depending on Internet connection, but normally not longer than 15-20 minutes (usually less). If You see that step is running for a long time (more that 20-30 minutes for each step) - You can interrupt installation by closing window.  
   
 "Waiting for SSH" step running for more than 5 minutes means that virtual machine can not start or is inaccessible. See https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting in this case.  
 
