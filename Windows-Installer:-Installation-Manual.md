@@ -8,7 +8,7 @@
 
    3. At least 3 GB of free disk space (for virtual machine, can grow)  
   
-   4. Windows 7-Eng, Windows 8, 8.1, 10  
+   4. Windows 7, Windows 8, 8.1, 10  
   
    5. Hardware virtualization support allowed in BIOS, even if You are installing it on virtual machine  
   
@@ -35,7 +35,7 @@ Installer will install Subutai Social and required software:
   
    7. TAP driver  
 
-   8. MinGW64 ssh and ssh-keygen  
+   8. OpenSSH ssh, ssh-keygen and scp  
 
 ##2. Installation modes
 
