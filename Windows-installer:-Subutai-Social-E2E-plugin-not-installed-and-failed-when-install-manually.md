@@ -7,7 +7,8 @@ http://infonion.ru/vladislav/texnika-i-internet/oshibka-download-interrupted-pri
 We recommend to check `hosts` file: `<SystemDrive:>\Windows\System32\drivers\etc\hosts`. If You find line containing `google.com` - delete it (make backup copy of `hosts` file first!)  and it will be possible to install E2E plugin (as well as any others plugins).
 
 For example You can find:
-> # Copyright (c) 1993-2009 Microsoft Corp.
+`
+# Copyright (c) 1993-2009 Microsoft Corp.
 #
 # This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
 #
@@ -36,4 +37,5 @@ For example You can find:
 127.0.0.1       adobeereg.com
 127.0.0.1       OCSP.SPO1.VERISIGN.COM
 127.0.0.1       activate-sea.adobe.com127.0.0.1 clients2.google.com
+`
 
