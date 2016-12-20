@@ -80,9 +80,9 @@ Some antivirus software (Comodo for example) can prevent copying of files during
   
 On all virtual machines Hardware virtualization support should be configured on creation time. If configured later - will not work.  
 
-On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case.
-
-### 2.3  Other issues
+On Linux host virtual machines running on Oracle Virtual Box works as Hardware Virtualization support is not allowed in any case. 
+ 
+### 3.3  Other issues
 Some issues are described here: https://github.com/subutai-io/installers/wiki/Windows-Installer:-Trobleshooting and on this page too 
   
 ## 4. Installer Download  
@@ -207,9 +207,15 @@ If it did not help - try to reload subutai virtual machine, wait ~ 5 minutes and
 If Monitor page is still empty - probably installation was unsuccessful, uninstall Subutai and try to install it again. 
  
 
-4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check if plugin was installed and enable it in Chrome Control->Settings->Extentions. If You did not find E2E plugin on Extentions Page,  check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) and create key.  
+4.  Check if E2E plugin installed and active. If You see pop-up menu asking to enable E2E plugin, please enable it. If not - check if plugin was installed and enable it in Chrome Control->Settings->Extentions. If You did not find E2E plugin on Extentions Page,  check messages in upper right corner and if You find a message informing that E2E plugin was not installed, install it (press Install button) or find and install "Subutai Social E2E" manually. 
+ 
+Create key:  
    
-![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG)
+![No Plugin](https://cloud.githubusercontent.com/assets/16958983/15532158/23cc7d44-2280-11e6-91c2-ba3952e4c524.JPG) 
+ 
+Note: In some cases You can get "Plugin download error" during plugin installation. Please read this link to resolve it: 
+ 
+[How to resolve "plugin Download error"](https://github.com/subutai-io/installers/wiki/Windows-installer:-Subutai-Social-E2E-plugin-not-installed-and-failed-when-install-manually)
    
 Key creation:  
 
