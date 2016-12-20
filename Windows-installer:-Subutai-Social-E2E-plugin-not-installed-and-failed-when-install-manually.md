@@ -1,5 +1,6 @@
 If You can not find "Subutai Social E2E" plugin after installation, try to install it manually. Sometimes This error message can appear:
  
+![E2E download error](https://github.com/subutai-io/installers/blob/win/windows/screenshots/E2E_download_interrupted.png) 
 
 You can find some information here:
 http://infonion.ru/vladislav/texnika-i-internet/oshibka-download-interrupted-pri-ustanovke-rasshirenij-v-google-chrome
