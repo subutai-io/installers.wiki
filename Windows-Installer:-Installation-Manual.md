@@ -169,17 +169,22 @@ This Stage can run for 40 minutes depending on Internet connection, but normally
 
 ###5.3 Finishing Installation 
 When all the installation steps completed You will see Installation Finished form and SubutaiTray Login form appearing   within 10-20 seconds. 
-![Installation completed](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Complete.PNG) 
-
+ 
+![Installation Complete](https://github.com/subutai-io/installers/blob/win/windows/screenshots/10_Installation_Complete.PNG)
+ 
 It means that installation successfully finished, but we still need to check if everything was installed successfully and works properly (See Post-install actions below) and find Tutorials here: https://subutai.io/first-launch.html 
 
 If installation cancelled by user, You will see  
   
-![Installation Cancelled](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/10_Installation_Cancelled.PNG) 
+![Installation Cancelled](https://github.com/subutai-io/installers/blob/win/windows/screenshots/10_Installation_Cancelled.PNG) 
 
-If installation failed by another reason, You will see "Installation failed" banner.
+If installation failed by another reason, You will see "Installation failed" banner: 
+ 
+![Installation Failed](https://github.com/subutai-io/installers/blob/win/windows/screenshots/10_Installation_Failed.PNG)
 
-Click on it and uninstall procedure will start (some files could be installed before cancelling or faulted).
+Click on it and uninstall procedure will start (some files could be installed before cancelling or faulted). 
+In most cases installation fails due to network errors, check Your network state and try to reinstall later. 
+
   
 ##6  Post-install actions  
   
