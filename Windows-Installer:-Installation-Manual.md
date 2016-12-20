@@ -111,9 +111,9 @@ Right click downloaded file and Run as Administrator. You will see start window,
  
 ![Before install 2](https://github.com/subutai-io/installers/blob/master/windows/screenshots/00_RunBox.PNG) 
 
-![Start_Inno](https://github.com/subutai-io/installers/blob/master/windows/screenshots/02_Inno_Installer.PNG) 
+![Start_Inno](https://github.com/subutai-io/installers/blob/win/windows/screenshots/02_Inno_Installer.PNG) 
 
-![Inno_Select folder](https://github.com/subutai-io/installers/blob/master/windows/screenshots/03_Inno_Installer.PNG)
+![Inno_Select folder](https://github.com/subutai-io/installers/blob/win/windows/screenshots/03_Inno_Installer.PNG)
 
 First phase of installation starts. Installer copies files needed for installation, allows to define installation directory, adds Subutai keys to Windows Registry, registers Subutai(so You can see it in Control Panel-Programs and features) and starts second stage of installation.
   
