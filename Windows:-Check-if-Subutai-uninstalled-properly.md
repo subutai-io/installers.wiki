@@ -9,9 +9,10 @@
   
 
    `<installdir>\home` removed 
-   ``<installdir>\bin` removed 
+   `<installdir>\bin` removed 
    `<systemdrive>\Users\<username>\.ssh\known_hosts` removed 
    `<systemdrive>\temp\Subutai_Log\uninstall-clean.exe` removed, only last logs exist 
+ 
    all files in `<systemdrive>` removed 
 
 
