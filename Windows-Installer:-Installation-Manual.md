@@ -195,11 +195,8 @@ If You see page without monitoring data - try to receive it.
     
 ![Monitor bad](https://cloud.githubusercontent.com/assets/16958983/15532197/429d36aa-2280-11e6-8db4-eabf9657bdda.JPG)  
    
-Wait for 1-2 minutes and check again. Try it 3-5 times. 
-Also try the next: Go to Resourse Host menu, "Remove" RH: 
-
-![no monitoring data to do](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/82_no_monitorig_to_do.png)  
-
+Wait for 1-2 minutes and check again. 
+ 
 Update page (press F5) 3-5 times. Monitoring data should appear on Monitoring page. 
  
 If it did not help - try to reload subutai virtual machine, wait ~ 5 minutes and launch Subutai Social console again.  
