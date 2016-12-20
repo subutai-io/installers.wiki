@@ -11,4 +11,4 @@ So turn off these antivirus software for time of download/installation of Subuta
 
 Some antivirus software (Comodo for example, others can be added as tested) can prevent copying of files during installation, some will give warnings and perform checks (Avira, AVAST), this why we ask You to turn off antivirus software for installation time.  
 
-360 Total Security software should be turned off on uninstal too (~ 10 minutes).
+360 Total Security software should be turned off on uninstal too (~ 10 minutes).  
