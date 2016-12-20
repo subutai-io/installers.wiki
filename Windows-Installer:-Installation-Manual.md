@@ -148,8 +148,9 @@ Push Install button to start components download and  installation.
 
 ###5.2  Downloading and Installing of needed software, second stage of Installation  
 
-When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step.  
-![Installation Form](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/09_Install_Form.PNG) 
+When the Preinstall form is closed in a few seconds after, the second stage of Installation will actually start - You will see Initialization of Subutai Social window, showing installation step. 
+ 
+![Installation form](https://github.com/subutai-io/installers/blob/win/windows/screenshots/09_Install_Form.PNG) 
 
 During installation process You can be asked two times, so be carefull:
 
