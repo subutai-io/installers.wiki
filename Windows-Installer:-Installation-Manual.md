@@ -68,18 +68,9 @@ After installation You need to start SubutaiTray (Subutai icon on desktop or in 
 
 ##3.  Known Issues  
   
-###3.1.  Fault positives from Jiangmin and Qihoo-360 Antivirus/Antimalware Software
-  
-There are some antivirus engines which can show false positive on virus/malware checks: 
-
-  1. Jiangmin (www.jiangmin.com) can show positive for Hoax.ArchSMS.brit for installer (subutai-network-installer*.exe). 
-
-
-  2. Qihoo-360 (360 Total Security, https://www.360totalsecurity.com/en/) shows positive (HEUR/QVM03.0.0000.Malware.Gen) for all Visual Studio compiled .exe without digital signature. 
-
-  3. Zillya (Ukraine) can show positive for Dropper.Dinwod.Win32.2970 (supposed risk) for installer (subutai-network-installer*.exe).   
-
-So turn off these antivirus software for time of download/installation of Subutai Social software. 
+###3.1.  Fault positives from Antivirus/Antimalware Software  
+ 
+[Read here about Antivirus software issues](https://github.com/subutai-io/installers/wiki/Windows-Installer:-Known-Issues-with-Antivirus-Software)
 
 Some antivirus software (Comodo for example) can prevent copying of files during installation, that's why we recommend You to turn off antivirus software for installation time. 
 
