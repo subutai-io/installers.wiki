@@ -117,7 +117,7 @@ Right click downloaded file and Run as Administrator. You will see start window,
 
 First phase of installation starts. Installer copies files needed for installation, allows to define installation directory, adds Subutai keys to Windows Registry, registers Subutai(so You can see it in Control Panel-Programs and features) and starts second stage of installation.
   
-![Close form for 1st stage](https://github.com/subutai-io/installers/blob/master/windows/screenshots/05_Inno_Installer.PNG) 
+![Close form for 1st stage](https://github.com/subutai-io/installers/blob/win/windows/screenshots/05_Inno_Installer.PNG) 
  
 Close first phase installer when Close button becomes active.  
   
