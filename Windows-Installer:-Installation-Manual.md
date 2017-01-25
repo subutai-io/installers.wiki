@@ -113,31 +113,32 @@ Close first phase installer when Close button becomes active.
   
 After it first stage finished, second - main - part of installation begins.  
   
-![Preinstall form](https://github.com/subutai-io/installers/blob/master/windows/screenshots/06_Confirm_Form.PNG)
+![Preinstall form](https://github.com/subutai-io/installers/blob/win/windows/screenshots/06_Confirm_Form.PNG)
  
 There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system". If full installation is impossible, You will see message box informing that You can install Desktop Client: 
-![](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_1_Confirm_Form_Win7_Client.PNG)
+![Installation impossible MsgBox](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_1_Confirm_Form_Win7_Client.PNG)
 
 You see resources that do not allow to install Subutai colored in red:   
 ![Cannot install win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_Confirm_Form_bad.PNG) 
  
 You can choose Client-Only installation: 
-![client-Only win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_2_Confirm_Form_Win7_Client.PNG)
-  
+![client-Only win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_2_Confirm_Form_bad.PNG) 
+ 
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
-![Preinstall Form Win 7](https://github.com/subutai-io/installers/blob/master/windows/screenshots/08_Confirm_Form_Win7.PNG) 
+![Preinstall Form Win 7](https://github.com/subutai-io/installers/blob/win/windows/screenshots/08_Confirm_Form_Win7.PNG) 
   
 In this case You can:  
 
   1. Close form and cancel installation (close Installer window). In this case You may see that uninstall starts as some changes were done in Your system. See Uninstall section.
-  2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). If You see the step "Waiting for SSH" is running more that 10-15 minutes, close Installer window and uninstall.
+  2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). If You see the step "Waiting for SSH" is running more that 10-15 minutes, close Installer window and uninstall. 
+  3. Choose Client-Only installation (check Desktop Client option only)  
   
 To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can find  in <InstDir>\bin (usually C:\Subutai\bin> and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool (downloaded from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592). 
 
 Note: Hardware Virtualization support must be enabled even if You are installing Subutai on virtual machine.  
   
-Choose installation type (Full, RH only, Client only). Do not change installation directory!  
+Choose installation type (RH only, Desktop Client only, RH + Client, RH + MH + Client). Do not change installation directory!  
 
 Push Install button to start components download and  installation.
 
