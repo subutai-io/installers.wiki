@@ -40,9 +40,9 @@ Installer will install Subutai Social and required software:
 ##2. Installation modes
 
 You can check options to install:  
-1. Resource host (RH) 
-2. Management Host (MH) 
-3. Desktop Client (Client, includes P2Pservice, SubutaiTray, Google chrome and E2E plugin)  
+ 1. Resource host (RH)  
+ 2. Management Host (MH)  
+ 3. Desktop Client (Client, includes P2Pservice, SubutaiTray, Google chrome and E2E plugin)  
  
 Management host installation includes Resource Host and Desktop Client, so if You check Management Host, two other options will be checked automatically. So, You can install: 
 * RH only 
