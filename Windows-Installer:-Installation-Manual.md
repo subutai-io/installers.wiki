@@ -40,14 +40,14 @@ Installer will install Subutai Social and required software:
 ##2. Installation modes
 
 You can check options to install:  
-1. Resource host (RH)
-2. Management Host (MH)
+1. Resource host (RH) 
+2. Management Host (MH) 
 3. Desktop Client (Client, includes P2Pservice, SubutaiTray, Google chrome and E2E plugin)  
  
 Management host installation includes Resource Host and Desktop Client, so if You check Management Host, two other options will be checked automatically. So, You can install: 
-* RH only
-* RH and Desktop Client
-* Desktop Client Only
+* RH only 
+* RH and Desktop Client 
+* Desktop Client Only 
 * RH + MH + Client  
 
 For start full installation (RH + MH + Client) recommended.
@@ -122,7 +122,7 @@ You see resources that do not allow to install Subutai colored in red:
 ![Cannot install win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_Confirm_Form_bad.PNG) 
  
 You can choose Client-Only installation: 
-![client-Only win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_1_Confirm_Form_Win7_Client.PNG)
+![client-Only win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_2_Confirm_Form_Win7_Client.PNG)
   
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
