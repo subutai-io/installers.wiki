@@ -39,31 +39,21 @@ Installer will install Subutai Social and required software:
 
 ##2. Installation modes
 
-You can choose one of 3 options to install:  
-1. Full: Resource host + management + client  
-2. RH only - will install virtual machine only  
-3. Client only: P2Pservice, SubutaiTray, Google chrome and E2E plugin  
-  
-Trial installation provide all software needed to start with Subutai Social, recommended.
-Client only installation is recommended if You are going to work with environments running on other hosts, and not going to create resource host or management host.
-"RH only" can be used to install few resourse hosts (and may be one management host) on your computer, recommended for advanced users.  
-  
-If You have installed Management host and need to install one or many resource hosts, actions should be:  
-  
-1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall.  
-2. Do not remove virtual machines if You are going to use them!  
-3. Do not remove Subutai installation directory if You are not going to upgrade client!  
-4. Run installation ("Full" or "RH only") 
+You can check options to install:  
+1. Resource host (RH)
+2. Management Host (MH)
+3. Desktop Client (Client, includes P2Pservice, SubutaiTray, Google chrome and E2E plugin)  
+ 
+Management host installation includes Resource Host and Desktop Client, so if You check Management Host, two other options will be checked automatically. So, You can install: 
+* RH only
+* RH and Desktop Client
+* Desktop Client Only
+* RH + MH + Client  
 
-If You have installed Management Host(MH) or one or many Resource Hosts(RH) and want to install or upgrade client: 
+For start full installation (RH + MH + Client) recommended.
+Client only installation is recommended if You are going to work with environments running on other hosts, and not going to create resource host or management host.
+"RH only" can be used to install resource host on your computer, recommended for advanced users.  
   
-1. Run Subutai uninstall (from Control Panel or from Start->Subutai(folder)-> Uninstall. 
-2. Do not remove virtual machines if You are going to use them!  
-3. Remove bin folder in Subutai installation directory (or all directory)  
-4. Run installation "Client only"  
- 
-Note: if You are upgrading, do not change installation directory.
- 
 After installation You need to start SubutaiTray (Subutai icon on desktop or in Start menu) and login into hub.  
 
 ##3.  Known Issues  
@@ -103,9 +93,9 @@ If You are using Jiangmin antivirus/antimalware software, disable it for downloa
   
 ### 5.1 Preinstallation Check, First Stage 
   
-Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if were changed since last download.
+Note: If You have installed Subutai before, uninstall it with Start->All applications->Subutai folder->Uninstall, check if no virtual machines containing "subutai" in name are running! Also remove bin/ subfolder from the installation directory (usually it is "C:\Subutai" folder) if it was not removed or remove installation folder completely (but we recommend to keep all files and subfolders except bin/ - it saves download time for big files - snappy.ova, virtualbox.exe, chrome.msi). Files will be downloaded only if were changed since last download.
 
-Right click downloaded file and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
+Double click downloaded file or Right click and Run as Administrator. You will see start window, asking if You really want to install. Click Yes.  
  
 ![Before install 1](https://github.com/subutai-io/installers/blob/master/windows/screenshots/00_Before.PNG) 
  
@@ -125,9 +115,14 @@ After it first stage finished, second - main - part of installation begins.
   
 ![Preinstall form](https://github.com/subutai-io/installers/blob/master/windows/screenshots/06_Confirm_Form.PNG)
  
-There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system" or "Sorry, Subutai can not be installed", and You see resources that do not allow to install Subutai colored in red:   
-   
-![Cannot install win 10](https://github.com/subutai-io/installers/blob/master/windows/screenshots/07_Confirm_Form_bad.PNG) 
+There You can see if Subutai Social can be installed on Your system, some tips and link to this manual. If You run on Windows 8 and newer, You can see definite answer - "Subutai can be installed on Your system". If full installation is impossible, You will see message box informing that You can install Desktop Client: 
+![](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_1_Confirm_Form_Win7_Client.PNG)
+
+You see resources that do not allow to install Subutai colored in red:   
+![Cannot install win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_Confirm_Form_bad.PNG) 
+ 
+You can choose Client-Only installation: 
+![client-Only win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/07_1_Confirm_Form_Win7_Client.PNG)
   
 But for Windows 7 we can not define if Hardware Virtualization support enabled or not:   
   
