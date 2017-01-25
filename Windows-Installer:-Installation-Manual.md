@@ -134,7 +134,7 @@ In this case You can:
   2. Press Next button and proceed with installation. But installation can be unsuccessful (or can be successful). If You see the step "Waiting for SSH" is running more that 10-15 minutes, close Installer window and uninstall. 
   3. Choose Client-Only installation (check Desktop Client option only)  
   
-To avoid that Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can find  in <InstDir>\bin (usually C:\Subutai\bin> and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool (downloaded from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592). 
+Windows 7 users should check HW virtualization themselves before installing Subutai. You can do it in BIOS processor settings (enable VT-x), or You can find  in <InstDir>\bin (usually C:\Subutai\bin> and run (as Administrator) Microsoft Hardware-assisted virtualization (HAV) detection tool (downloaded from Official web site https://www.microsoft.com/en-us/download/details.aspx?id=592). 
 
 Note: Hardware Virtualization support must be enabled even if You are installing Subutai on virtual machine.  
   
