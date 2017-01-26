@@ -4,7 +4,7 @@
 * Start Menu->Subutai Folder->Uninstall
 * Run uninstall-clean.exe (can be found in <installation dir>\bin or in <SysDrive>\temp\Subutai_Log) as Administrator
 * If run installer when Subutai already installed:
-![Uninstall from setup](https://github.com/subutai-io/installers/blob/win-2bs/windows/screenshots/71_Uninstall_from_Setup.PNG)  
+![Uninstall from setup](https://github.com/subutai-io/installers/blob/win/windows/screenshots/71_Uninstall_from_Setup.PNG)  
   
 #2. Uninstall Process
 Unistall starts with Message Box asking if You really want to uninstall, click Yes. Uninstall process bar form appears: 
