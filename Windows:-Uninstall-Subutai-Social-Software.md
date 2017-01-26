@@ -1,11 +1,12 @@
 # 1. Uninstall methods
 * You can start uninstall process from:  
 * Control Panel ->Programs and Features (do not uninstall Oracle Virtual Box software)
-* Start Menu->Subutai Folder->Uninstall
-        On Windows 10: 
-![Run win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/70_1_Uninstall_Statr_win10.PNG) 
+* Start Menu->Subutai Folder->Uninstall  
+
+    On Windows 10: 
+ ![Run win 10](https://github.com/subutai-io/installers/blob/win/windows/screenshots/70_1_Uninstall_Statr_win10.PNG) 
  
-        On other: 
+     On other: 
 ![run win 7](https://github.com/subutai-io/installers/blob/win/windows/screenshots/70_2_Uninstall_Statr_win07.PNG)
 
 * Run uninstall-clean.exe (can be found in <installation dir>\bin or in <SysDrive>\temp\Subutai_Log) as Administrator
