@@ -14,6 +14,9 @@ Uninstalling TAP driver software and removing installation folder are checked by
  
 Do not remove VirtualBox software if You planning to install Subutai again or using other virtual machines. Native MSI uninstaller for Oracle VirtualBox will start, so please do not uninstall VirtualBox if uninstalling from Control Panel - it uses MSI uninstaller for Subutai, so second MSI can not run.
 
+Uninstall Google Chrome included because sometimes Google Chrome invisible in Control Panel -> Programs and features and can not be uninstalled as usual.
+Please note, that it always better to uninstall third-party software  from Control Panel -> Programs and Features.
+
 After You pressed Uninstall button, form shows steps of uninstall process.
   
 How to check if everything was removed: https://github.com/subutai-io/installers/wiki/Windows:-Check-if-Subutai-uninstalled-properly 
